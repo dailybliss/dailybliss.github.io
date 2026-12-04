@@ -12,7 +12,7 @@ DailyBliss helps people bring timeless spiritual practices — rising in the sac
 ## Apps
 
 ### SereneRise — Brahma Muhurta Time & Widget
-Precise daily **Brahma Muhurta** times for your exact location, right on your home screen. SereneRise calculates the sacred pre-dawn window (roughly 96 to 48 minutes before sunrise) from your precise coordinates, works anywhere in the world, updates automatically each day, and runs fully offline with no ads, account, or tracking. The Android version is localized into 25+ languages.
+Precise daily **Brahma Muhurta** times for your exact location, right on your mobile home screen. SereneRise calculates the sacred pre-dawn window (roughly 96 to 48 minutes before sunrise) from your precise coordinates, works anywhere in the world, updates automatically each day, and runs fully offline with no ads, account, or tracking. The Android version is localized into 25+ languages.
 
 - **Platforms:** Android & iOS
 - **Google Play:** https://play.google.com/store/apps/details?id=com.dailybliss.serenerise
