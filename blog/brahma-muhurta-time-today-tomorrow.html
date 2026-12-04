@@ -442,6 +442,14 @@ last_modified_at: 2026-11-23
     .sort(function (a, b) { return a.name.localeCompare(b.name); });
   var activeIdx = -1;
 
+  // Carry the chosen city to the full-year calendar link(s) as ?city=<slug>
+  var calLinks = Array.prototype.slice.call(document.querySelectorAll('a[href*="brahma-muhurta-calendar"]'))
+    .map(function (a){ return { el: a, base: a.getAttribute('href').split('?')[0] }; });
+  function citySlug(label){ return label.split(',')[0].trim().toLowerCase().replace(/\s+/g, '-'); }
+  function updateCalLinks(slug){
+    calLinks.forEach(function (o){ o.el.setAttribute('href', slug ? (o.base + '?city=' + encodeURIComponent(slug)) : o.base); });
+  }
+
   function closeList(){ cityList.hidden = true; cityInput.setAttribute('aria-expanded','false'); activeIdx = -1; }
   function filterOptions(q){
     q = (q || '').trim().toLowerCase();
@@ -515,6 +523,7 @@ last_modified_at: 2026-11-23
     var c = CITIES[idx];
     render(c[1], c[2], c[3], c[0]);
     cityInput.value = c[0]; lastCityLabel = c[0];
+    updateCalLinks(citySlug(c[0]));
     if (remember !== false) save({type:'city', idx:idx});
   }
 
@@ -532,6 +541,7 @@ last_modified_at: 2026-11-23
       try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch(e) { tz = undefined; }
       render(pos.coords.latitude, pos.coords.longitude, tz, 'your current location');
       cityInput.value = ''; lastCityLabel = '';
+      updateCalLinks('');
       save({type:'geo', lat:pos.coords.latitude, lon:pos.coords.longitude, tz:tz});
     }, function () {
       statusEl.hidden = false;
