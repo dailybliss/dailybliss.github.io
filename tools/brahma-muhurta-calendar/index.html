@@ -506,8 +506,15 @@ function loadFromURL() {
   const params = new URLSearchParams(window.location.search);
   const citySlug = params.get('city');
   if (!citySlug) return;
-  const q = citySlug.replace(/-/g, ' ').toLowerCase();
-  const match = CITIES.find(c => c[0].toLowerCase() === q);
+  // Match using the same slug rule the links are built with (spaces -> hyphens),
+  // so names with spaces (Navi Mumbai) and hyphens (Hubli-Dharwad) both round-trip.
+  const toSlug = s => s.toLowerCase().replace(/\s+/g, '-');
+  const target = citySlug.toLowerCase();
+  let match = CITIES.find(c => toSlug(c[0]) === target);
+  if (!match) {
+    const norm = s => s.toLowerCase().replace(/[-\s]+/g, ' ').trim();
+    match = CITIES.find(c => norm(c[0]) === norm(citySlug));
+  }
   if (match) {
     document.getElementById('city-input').value = match[0] + ', ' + match[1];
     generateCalendar(match[0] + ', ' + match[1], match[2], match[3], match[4]);
