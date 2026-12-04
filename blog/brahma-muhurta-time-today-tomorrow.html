@@ -100,9 +100,12 @@ last_modified_at: 2026-11-23
   <div class="bm-w-controls">
     <button type="button" id="bm-locate" class="bm-btn">📍 Use my location</button>
     <span class="bm-or">or</span>
-    <select id="bm-city" class="bm-select" aria-label="Choose a city">
-      <option value="">Choose a city…</option>
-    </select>
+    <div class="bm-combo" id="bm-combo">
+      <input type="text" id="bm-city" class="bm-select" role="combobox"
+             aria-expanded="false" aria-controls="bm-city-list" aria-autocomplete="list"
+             aria-label="Choose a city" autocomplete="off" placeholder="Type or choose a city…">
+      <ul class="bm-city-list" id="bm-city-list" role="listbox" aria-label="Cities" hidden></ul>
+    </div>
   </div>
 
   <p class="bm-w-status" id="bm-status">Use your location or choose a city to see the Brahma Muhurta time today and tomorrow instantly.</p>
@@ -164,6 +167,26 @@ last_modified_at: 2026-11-23
     border: 1px solid var(--lavender, rgba(160,130,200,0.3));
     background: #fff; color: var(--ink, #2b2522); min-width: 180px; max-width: 100%;
   }
+  .bm-combo { position: relative; min-width: 220px; max-width: 100%; }
+  .bm-combo .bm-select { width: 100%; box-sizing: border-box; cursor: text; }
+  .bm-city-list {
+    position: absolute; z-index: 50; left: 0; right: 0; top: calc(100% + 4px);
+    margin: 0; padding: 4px; list-style: none; text-align: left;
+    background: #fff; border: 1px solid var(--lavender, rgba(160,130,200,0.45));
+    border-radius: 10px; box-shadow: 0 12px 34px rgba(26,21,53,0.20);
+    max-height: 264px; overflow-y: auto; overscroll-behavior: contain;
+    scrollbar-width: auto; scrollbar-color: #b07820 #f0ecf6;
+  }
+  .bm-city-list::-webkit-scrollbar { width: 12px; }
+  .bm-city-list::-webkit-scrollbar-track { background: #f0ecf6; border-radius: 0 10px 10px 0; }
+  .bm-city-list::-webkit-scrollbar-thumb { background: #c6ad8a; border-radius: 10px; border: 3px solid #fff; }
+  .bm-city-list::-webkit-scrollbar-thumb:hover { background: #b07820; }
+  .bm-city-list li {
+    padding: 9px 12px; border-radius: 7px; font-size: 14px; color: var(--ink, #2b2522); cursor: pointer;
+  }
+  .bm-city-list li.bm-active, .bm-city-list li:hover { background: rgba(176,120,32,0.12); }
+  .bm-city-list li.bm-city-empty { color: var(--subtle); cursor: default; }
+  .bm-city-list li.bm-city-empty:hover { background: transparent; }
   .bm-w-status { font-size: 14px; color: var(--subtle); margin: 10px 0 0; }
   .bm-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
   .bm-card {
@@ -409,16 +432,44 @@ last_modified_at: 2026-11-23
   var weekEl   = document.getElementById('bm-week');
   var weekBody = document.getElementById('bm-week-body');
   var locLabel = document.getElementById('bm-loc-label');
-  var citySel  = document.getElementById('bm-city');
+  var cityInput = document.getElementById('bm-city');
+  var cityList  = document.getElementById('bm-city-list');
+  var combo     = document.getElementById('bm-combo');
+  var lastCityLabel = '';
 
-  // Build the dropdown alphabetically, keeping each option's original index as its value
-  CITIES.map(function (c, i) { return { name: c[0], i: i }; })
-    .sort(function (a, b) { return a.name.localeCompare(b.name); })
-    .forEach(function (e) {
-      var o = document.createElement('option');
-      o.value = String(e.i); o.textContent = e.name;
-      citySel.appendChild(o);
-    });
+  // Options sorted alphabetically, keeping each city's original index
+  var OPTIONS = CITIES.map(function (c, i) { return { name: c[0], i: i }; })
+    .sort(function (a, b) { return a.name.localeCompare(b.name); });
+  var activeIdx = -1;
+
+  function closeList(){ cityList.hidden = true; cityInput.setAttribute('aria-expanded','false'); activeIdx = -1; }
+  function filterOptions(q){
+    q = (q || '').trim().toLowerCase();
+    if (!q) return OPTIONS;
+    return OPTIONS.filter(function (o){ return o.name.toLowerCase().indexOf(q) !== -1; });
+  }
+  function openList(items){
+    cityList.innerHTML = '';
+    if (!items.length){
+      var em = document.createElement('li'); em.className = 'bm-city-empty'; em.textContent = 'No matching city';
+      cityList.appendChild(em);
+    } else {
+      items.forEach(function (o){
+        var li = document.createElement('li');
+        li.setAttribute('role','option'); li.setAttribute('data-idx', String(o.i));
+        li.textContent = o.name; cityList.appendChild(li);
+      });
+    }
+    cityList.hidden = false; cityInput.setAttribute('aria-expanded','true');
+  }
+  function optionEls(){ return cityList.querySelectorAll('li[role="option"]'); }
+  function setActive(pos){
+    var lis = optionEls(); if (!lis.length) return;
+    if (pos < 0) pos = lis.length - 1; if (pos >= lis.length) pos = 0;
+    activeIdx = pos;
+    for (var k = 0; k < lis.length; k++){ lis[k].classList.toggle('bm-active', k === pos); }
+    lis[pos].scrollIntoView({ block: 'nearest' });
+  }
 
   function shortName(n){ return n.split(',')[0]; }
   function save(obj){ try { localStorage.setItem('bm_choice', JSON.stringify(obj)); } catch(e){} }
@@ -463,7 +514,7 @@ last_modified_at: 2026-11-23
   function renderCity(idx, remember){
     var c = CITIES[idx];
     render(c[1], c[2], c[3], c[0]);
-    citySel.value = String(idx);
+    cityInput.value = c[0]; lastCityLabel = c[0];
     if (remember !== false) save({type:'city', idx:idx});
   }
 
@@ -480,7 +531,7 @@ last_modified_at: 2026-11-23
       var tz;
       try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch(e) { tz = undefined; }
       render(pos.coords.latitude, pos.coords.longitude, tz, 'your current location');
-      citySel.value = '';
+      cityInput.value = ''; lastCityLabel = '';
       save({type:'geo', lat:pos.coords.latitude, lon:pos.coords.longitude, tz:tz});
     }, function () {
       statusEl.hidden = false;
@@ -488,12 +539,33 @@ last_modified_at: 2026-11-23
     }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 3600000 });
   });
 
-  // City dropdown
-  citySel.addEventListener('change', function () {
-    var v = citySel.value;
-    if (v === '') return;
-    renderCity(parseInt(v, 10), true);
+  // City combobox — type to search; the list has a proper, always-visible scrollbar
+  cityInput.addEventListener('focus', function(){ cityInput.select(); openList(OPTIONS); });
+  cityInput.addEventListener('input', function(){ openList(filterOptions(cityInput.value)); setActive(0); });
+  cityInput.addEventListener('keydown', function(e){
+    if (cityList.hidden && (e.key === 'ArrowDown' || e.key === 'ArrowUp')){ openList(filterOptions(cityInput.value)); setActive(0); e.preventDefault(); return; }
+    if (e.key === 'ArrowDown'){ setActive(activeIdx + 1); e.preventDefault(); }
+    else if (e.key === 'ArrowUp'){ setActive(activeIdx - 1); e.preventDefault(); }
+    else if (e.key === 'Enter'){
+      var lis = optionEls();
+      if (!cityList.hidden && activeIdx >= 0 && lis[activeIdx]){ renderCity(parseInt(lis[activeIdx].getAttribute('data-idx'), 10), true); closeList(); e.preventDefault(); }
+    } else if (e.key === 'Escape'){ closeList(); }
   });
+  cityList.addEventListener('mousedown', function(e){
+    var li = e.target.closest ? e.target.closest('li[role="option"]') : null;
+    if (!li) return;
+    e.preventDefault();
+    renderCity(parseInt(li.getAttribute('data-idx'), 10), true);
+    closeList();
+  });
+  cityInput.addEventListener('blur', function(){
+    setTimeout(function(){
+      var ok = false, v = cityInput.value;
+      for (var k = 0; k < OPTIONS.length; k++){ if (OPTIONS[k].name === v){ ok = true; break; } }
+      if (!ok) cityInput.value = lastCityLabel;
+    }, 150);
+  });
+  document.addEventListener('click', function(e){ if (combo && !combo.contains(e.target)) closeList(); });
 
   // On load: show a window immediately — saved choice, else a timezone-matched default
   (function init(){
