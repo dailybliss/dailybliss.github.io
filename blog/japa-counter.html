@@ -205,28 +205,23 @@ last_modified_at: 2026-12-14
   </p>
 
   <style>
-  .jc-wrap{margin:18px 0;}
-  .jc-compare{width:100%;border-collapse:collapse;font-size:14px;background:rgba(255,255,255,0.5);border-radius:12px;overflow:hidden;}
-  .jc-compare th,.jc-compare td{padding:11px 10px;border-top:1px solid var(--lavender);vertical-align:middle;}
-  .jc-compare thead th{background:rgba(160,130,200,0.18);color:var(--ink);font-weight:600;border-top:0;text-align:center;}
-  .jc-compare thead th:first-child,.jc-compare thead th:nth-child(2){text-align:left;}
-  .jc-compare tbody td{text-align:center;}
-  .jc-compare tbody td:first-child,.jc-compare tbody td:nth-child(2){text-align:left;}
+  .jc-wrap{margin:18px 0;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--lavender);border-radius:12px;}
+  .jc-compare{width:100%;min-width:720px;border-collapse:collapse;font-size:14px;background:#faf8fd;}
+  .jc-compare th,.jc-compare td{padding:11px 10px;border-top:1px solid var(--lavender);border-left:1px solid rgba(160,130,200,0.18);vertical-align:middle;text-align:center;}
+  .jc-compare th:first-child,.jc-compare td:first-child{border-left:0;}
+  .jc-compare thead th{background:#e7e0f3;color:var(--ink);font-weight:600;border-top:0;}
+  .jc-compare th:first-child,.jc-compare td:first-child{text-align:left;position:sticky;left:0;z-index:1;background:#f1ecf8;min-width:170px;box-shadow:2px 0 4px -2px rgba(42,31,74,0.18);}
+  .jc-compare thead th:first-child{z-index:2;background:#e7e0f3;}
+  .jc-compare td:nth-child(2){text-align:left;}
   .jc-compare .yes{color:#2e7d32;font-weight:700;}
   .jc-compare .no{color:var(--subtle);}
   .jc-compare .sub{display:block;font-size:12px;color:var(--subtle);}
-  .jc-compare tr.jc-feat td{background:rgba(176,120,32,0.12);}
+  .jc-compare tr.jc-feat td{background:#f6edda;}
+  .jc-compare tr.jc-feat td:first-child{background:#f1e4c9;}
   @media (max-width:640px){
-    .jc-compare,.jc-compare tbody,.jc-compare tr,.jc-compare td{display:block;width:100%;box-sizing:border-box;}
-    .jc-compare thead{display:none;}
-    .jc-compare tr{margin:0 0 16px;border:1px solid var(--lavender);border-radius:12px;overflow:hidden;background:rgba(255,255,255,0.55);}
-    .jc-compare tr.jc-feat{border-color:rgba(176,120,32,0.55);}
-    .jc-compare tbody td{display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:right;border-top:1px solid var(--lavender);}
-    .jc-compare tbody td:nth-child(2){text-align:right;}
-    .jc-compare tbody td:first-child{display:block;text-align:left;font-size:16px;background:rgba(160,130,200,0.15);border-top:0;}
-    .jc-compare tr.jc-feat td:first-child{background:rgba(176,120,32,0.16);}
-    .jc-compare tbody td::before{content:attr(data-label);font-weight:600;color:var(--ink-soft);text-align:left;margin-right:auto;}
-    .jc-compare tbody td:first-child::before{content:"";}
+    .jc-compare{font-size:13px;min-width:640px;}
+    .jc-compare th,.jc-compare td{padding:9px 8px;}
+    .jc-compare th:first-child,.jc-compare td:first-child{min-width:140px;}
   }
   </style>
   <div class="jc-wrap">
@@ -352,14 +347,15 @@ last_modified_at: 2026-12-14
     </figcaption>
   </figure>
 
-  <h3>Listen: the Hare Krishna maha-mantra, 108 times</h3>
+  <h3>Listen: the right way to chant your mantra</h3>
   <p>
-    To hear how one full round of naam japa sounds, chant along with this slow-paced recording for
-    beginners. It repeats the Hare Krishna maha-mantra 108 times — one complete round:
+    However you count, it helps to hear how the mantra should sound before you begin. In this short talk,
+    Dr. Hansaji Yogendra of The Yoga Institute — the oldest organised yoga centre in the world — explains
+    the right way to chant Om, the root sound of every mantra:
   </p>
   <div style="position:relative; width:100%; max-width:720px; margin:0 auto; aspect-ratio:16/9; border-radius:14px; overflow:hidden;">
-    <iframe src="https://www.youtube-nocookie.com/embed/j7ItzIzlNtc"
-      title="Hare Krishna maha-mantra chanted 108 times at a slow pace for beginners — one round of japa"
+    <iframe src="https://www.youtube-nocookie.com/embed/eQTenvydZIo"
+      title="Right ways to chant OM — Dr. Hansaji Yogendra, The Yoga Institute"
       style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
       loading="lazy"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -367,7 +363,7 @@ last_modified_at: 2026-12-14
       allowfullscreen></iframe>
   </div>
   <p style="font-size:14px; color:var(--subtle); text-align:center; margin-top:10px;">
-    The Hare Krishna maha-mantra, chanted 108 times for one round of japa.
+    Dr. Hansaji Yogendra of The Yoga Institute on the right way to chant Om.
   </p>
 
   <h3>Listen: how to use a mala for japa</h3>
