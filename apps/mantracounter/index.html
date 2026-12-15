@@ -5,6 +5,24 @@ description: Enroll your mantras, set goals, chant with focus, and track your sp
 last_modified_at: 2026-09-28
 ---
 
+<!-- Google Ads conversion: store button clicks (Google Play + App Store) -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18125079213/IknsCP-P7cwdEK2F28JD',
+      'value': 1.0,
+      'currency': 'INR',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
 <article class="page">
 
   <section class="app-hero">
@@ -20,12 +38,14 @@ last_modified_at: 2026-09-28
       </p>
       <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:4px;">
         <a href="https://play.google.com/store/apps/details?id=com.dailybliss.mantracounter"
-           target="_blank" rel="noopener" aria-label="Get MantraCounter on Google Play">
+           target="_blank" rel="noopener" aria-label="Get MantraCounter on Google Play"
+           onclick="gtag_report_conversion();">
           <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
                alt="Get it on Google Play" height="56" style="display:block;">
         </a>
         <a href="https://apps.apple.com/us/app/mantra-counter-japa-tracker/id6783311196"
-           target="_blank" rel="noopener" aria-label="Download MantraCounter on the App Store">
+           target="_blank" rel="noopener" aria-label="Download MantraCounter on the App Store"
+           onclick="gtag_report_conversion();">
           <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
                alt="Download on the App Store" height="44" style="display:block;">
         </a>
