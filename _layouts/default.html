@@ -503,6 +503,9 @@
     .tool-panel { padding: 28px 20px; }
   }
 </style>
+
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include schema.html %}
 </head>
 <body>
   {% include header.html %}
@@ -511,5 +514,6 @@
   </main>
   {% include footer.html %}
   {% include consent-banner.html %}
+  {% include faq-schema.html %}
 </body>
 </html>
