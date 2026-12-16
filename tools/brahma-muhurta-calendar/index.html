@@ -524,6 +524,11 @@ function loadFromURL() {
     const norm = s => s.toLowerCase().replace(/[-\s]+/g, ' ').trim();
     match = CITIES.find(c => norm(c[0]) === norm(citySlug));
   }
+  if (!match) {
+    // Prefix fallback: a page slug may be shorter than the DB name
+    // (e.g. "san-francisco" -> "San Francisco Bay Area").
+    match = CITIES.find(c => toSlug(c[0]).indexOf(target + '-') === 0);
+  }
   if (match) {
     document.getElementById('city-input').value = match[0] + ', ' + match[1];
     generateCalendar(match[0] + ', ' + match[1], match[2], match[3], match[4]);
