@@ -1,0 +1,45 @@
+{%- comment -%} Sitewide Organization + WebSite, plus BlogPosting on blog articles {%- endcomment -%}
+{%- assign is_article = false -%}
+{%- if page.url contains "/blog/" and page.url != "/blog/" and page.url != "/blog/mantra/" and page.url != "/blog/brahma-muhurta/" -%}{%- assign is_article = true -%}{%- endif -%}
+{%- assign schema_img = page.image | default: '/assets/social/og-default.png' -%}
+{%- assign pub_date = page.date | default: page.last_modified_at -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "DailyBliss",
+      "url": "{{ site.url }}/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "{{ '/apple-touch-icon.png' | absolute_url }}"
+      },
+      "description": {{ site.description | jsonify }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "publisher": { "@id": "{{ site.url }}/#organization" }
+    }{% if is_article %},
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ page.url | absolute_url }}#article",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "mainEntityOfPage": "{{ page.url | absolute_url }}",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "image": "{{ schema_img | absolute_url }}",
+      {% if pub_date %}"datePublished": "{{ pub_date | date_to_xmlschema }}",{% endif %}
+      {% if page.last_modified_at %}"dateModified": "{{ page.last_modified_at | date_to_xmlschema }}",{% endif %}
+      "inLanguage": "en",
+      "author": { "@id": "{{ site.url }}/#organization" },
+      "publisher": { "@id": "{{ site.url }}/#organization" }
+    }{% endif %}
+  ]
+}
+</script>
