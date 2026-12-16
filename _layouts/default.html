@@ -512,6 +512,18 @@
   <main>
     {% include breadcrumbs.html %}
     {{ content }}
+    {%- if page.url contains "/blog/" and page.url != "/blog/" and page.url != "/blog/mantra/" and page.url != "/blog/brahma-muhurta/" -%}
+    <section style="max-width:720px;margin:36px auto 0;padding:0 24px;">
+      <div style="border-top:1px solid var(--lavender);padding-top:18px;display:flex;gap:14px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Jost,system-ui,sans-serif;font-size:20px;line-height:1;">&#10022;</div>
+        <div style="font-size:14px;color:var(--ink-soft);">
+          <strong>Written by DailyBliss</strong>
+          <p style="margin:4px 0 0;">DailyBliss creates free, privacy-first spiritual-wellness tools and in-depth guides to Brahma Muhurta, japa, and mantra practice, blending traditional Indian wisdom with modern technology. <a href="{{ '/about/' | relative_url }}">About DailyBliss &rarr;</a></p>
+          {%- if page.last_modified_at -%}<p style="margin:6px 0 0;color:var(--subtle);font-size:13px;">Last updated {{ page.last_modified_at | date: "%B %-d, %Y" }}</p>{%- endif -%}
+        </div>
+      </div>
+    </section>
+    {%- endif -%}
     {%- if page.url contains "/brahma-muhurta/" -%}{%- unless page.url contains "/blog/" -%}
     {%- comment -%} City-page enrichment: unique geo facts (from the page's own LAT/LON) + internal-link mesh via site.pages. No data file; no per-page edits. {%- endcomment -%}
     {%- assign _city = page.title | remove: "Brahma Muhurta Time in " | split: " (" | first | strip -%}
