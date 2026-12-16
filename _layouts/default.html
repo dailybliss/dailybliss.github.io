@@ -505,6 +505,7 @@
 </style>
 
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="application/atom+xml" title="DailyBliss" href="{{ '/feed.xml' | absolute_url }}">
   {% include schema.html %}
 </head>
 <body>
@@ -524,7 +525,7 @@
       </div>
     </section>
     {%- endif -%}
-    {%- if page.url contains "/brahma-muhurta/" -%}{%- unless page.url contains "/blog/" -%}
+    {%- if page.url contains "/brahma-muhurta/" -%}{%- unless page.url contains "/blog/" or page.url contains "/tools/" -%}
     {%- comment -%} City-page enrichment: unique geo facts (from the page's own LAT/LON) + internal-link mesh via site.pages. No data file; no per-page edits. {%- endcomment -%}
     {%- assign _city = page.title | remove: "Brahma Muhurta Time in " | split: " (" | first | strip -%}
     <section style="max-width:720px;margin:30px auto 0;padding:0 24px;">
