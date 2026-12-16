@@ -1,0 +1,58 @@
+# DailyBliss
+
+> DailyBliss creates simple, privacy-first spiritual-wellness tools and apps that blend ancient Indian wisdom with modern technology. Core topics: Brahma Muhurta (the sacred pre-dawn window), japa and mantra counting, and the meaning and practice of classical mantras. All tools are free, run in the browser with no sign-up, and calculate from the user's exact location.
+
+DailyBliss publishes free browser tools, mobile apps, and in-depth guides. The two recurring themes across the site are (1) **Brahma Muhurta** — how to find and practise in the pre-dawn window, calculated from local sunrise — and (2) **japa / mantra counting** — how to count mantras (mala, clicker, online, app) and the meaning of specific mantras. City-specific Brahma Muhurta times are available for 135+ cities worldwide.
+
+## Apps
+
+- [SereneRise](https://dailybliss.app/apps/serenerise/): Calculates the exact daily Brahma Muhurta time for the user's precise location and shows it on a mobile home-screen widget. Free to download, works worldwide, Android and iOS.
+- [MantraCounter](https://dailybliss.app/apps/mantracounter/): A digital japa and mantra counter — enroll any mantra or divine name, set daily and lifetime goals, count rounds of 108, and track practice over time. Free, private, Android and iOS.
+- [Vedic Wisdom](https://dailybliss.app/apps/vedicwisdom/): A daily-quote widget with one verse each day from the Bhagavad Gita, Upanishads, Vivekananda, Buddha, and Kabir. Android.
+
+## Free tools (browser-based, no sign-up)
+
+- [Brahma Muhurta Calculator](https://dailybliss.app/tools/brahma-muhurta/): Find today's Brahma Muhurta window for your exact location.
+- [Brahma Muhurta Calendar](https://dailybliss.app/tools/brahma-muhurta-calendar/): Annual Brahma Muhurta times for any city in the world; supports `?city=<slug>` to open a specific city directly.
+- [Online Mantra Counter](https://dailybliss.app/tools/mantra-counter/): A free online japa counter — tap or press the spacebar to count, tracks rounds of 108.
+- [Mantra Library](https://dailybliss.app/tools/mantra-library/): A searchable library of classical mantras with Devanagari script, transliteration, pronunciation, and meaning.
+
+## Brahma Muhurta guides
+
+- [Brahma Muhurta: Meaning, Time, Benefits & Do's & Don'ts](https://dailybliss.app/blog/brahma-muhurta-complete-guide/): The complete pillar guide — meaning, exact timing, how to calculate it, and benefits.
+- [Brahma Muhurta Time — Today & Tomorrow](https://dailybliss.app/blog/brahma-muhurta-time-today-tomorrow/): Find your Brahma Muhurta window for today and tomorrow at your exact location.
+- [Brahma Muhurta Time by City](https://dailybliss.app/blog/brahma-muhurta-time-by-city/): Index of Brahma Muhurta times for 135+ cities across India and abroad (each city has its own page at /brahma-muhurta/<city>/).
+- [What is Brahma Muhurta?](https://dailybliss.app/blog/what-is-brahma-muhurta/): The pre-dawn hour described in the Vedas and why it still matters.
+- [What to Do in Brahma Muhurta](https://dailybliss.app/blog/brahma-muhurta-practices/): A practical routine — yoga, pranayama, meditation, and more.
+- [Brahma Muhurta Meditation](https://dailybliss.app/blog/brahma-muhurta-meditation/): How and why to meditate in the Brahma Muhurta window, with benefits.
+- [The Science Behind Brahma Muhurta](https://dailybliss.app/blog/science-of-brahma-muhurta/): What peer-reviewed research says about the pre-dawn hour and circadian rhythms.
+- [Circadian Rhythm: Your Body's 24-Hour Clock](https://dailybliss.app/blog/circadian-rhythm-and-brahma-muhurta/): How the circadian clock works and how to align with it.
+- [5 Best Brahma Muhurta Time Apps](https://dailybliss.app/blog/best-brahma-muhurta-apps/): A comparison of Brahma Muhurta apps with ratings and links.
+
+## Japa & mantra-counting guides
+
+- [Japa Counter: Best Apps, Online Tools & Malas Compared](https://dailybliss.app/blog/japa-counter/): A comparison of japa counter options — naam japa counter and mantra counter apps, online counters, and malas — with how to choose.
+- [How to Count Mantras: Japa, Malas & the Meaning of 108](https://dailybliss.app/blog/how-to-count-mantras/): What japa is, how to use a mala, and why mantras are counted in 108.
+- [Ways to Count Mantra Chants](https://dailybliss.app/blog/mantra-counter-online/): Compare mala, finger counting, online counter, and app.
+- [10 Best Mantra Counter Apps](https://dailybliss.app/blog/best-mantra-counter-apps/): A comparison of mantra counter apps for japa with ratings and links.
+- [Japa, Naam Japa, and Mantra: What Is the Difference?](https://dailybliss.app/blog/japa-naam-japa-mantra-difference/): A clear guide to how these three terms relate.
+- [The Science Behind Mantra Chanting](https://dailybliss.app/blog/science-of-mantra-chanting/): What peer-reviewed research says about the benefits of mantra chanting.
+
+## Mantra meanings & how to chant
+
+- [Om (Aum): Meaning, Significance & How to Chant](https://dailybliss.app/blog/om-aum-mantra/)
+- [Gayatri Mantra: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/gayatri-mantra/) · [How to Correctly Chant the Gayatri Mantra](https://dailybliss.app/blog/how-to-chant-gayatri-mantra/)
+- [Maha Mrityunjaya Mantra: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/maha-mrityunjaya-mantra/) · [How to Correctly Chant the Maha Mrityunjaya Mantra](https://dailybliss.app/blog/how-to-chant-maha-mrityunjaya-mantra/)
+- [Om Namah Shivaya: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/om-namah-shivaya/)
+- [Hare Krishna Maha Mantra: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/hare-krishna-maha-mantra/)
+- [Om Mani Padme Hum: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/om-mani-padme-hum/)
+- [Om Gan Ganpataye Namah: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/om-gan-ganpataye-namah/)
+- [Om Namo Bhagavate Vasudevaya: Meaning, Benefits & How to Chant](https://dailybliss.app/blog/om-namo-bhagavate-vasudevaya/)
+
+## Optional
+
+- [Blog index](https://dailybliss.app/blog/): All DailyBliss articles.
+- [Mantra Guides hub](https://dailybliss.app/blog/mantra/): All mantra guides in one place.
+- [Brahma Muhurta Articles hub](https://dailybliss.app/blog/brahma-muhurta/): All Brahma Muhurta articles in one place.
+- [Apps overview](https://dailybliss.app/apps/) · [Tools overview](https://dailybliss.app/tools/)
+- [Sitemap](https://dailybliss.app/sitemap.xml): Full list of pages, including all city-specific Brahma Muhurta pages.
