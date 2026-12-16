@@ -1,0 +1,26 @@
+---
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ site.url }}/" rel="alternate" type="text/html"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ site.url }}/</id>
+  <author><name>DailyBliss</name></author>
+  {%- assign feed_posts = site.pages | where_exp: "p", "p.url contains '/blog/'" | where_exp: "p", "p.last_modified_at" | sort: "last_modified_at" | reverse -%}
+  {%- for post in feed_posts limit: 30 -%}
+  {%- unless post.url == "/blog/" or post.url == "/blog/mantra/" or post.url == "/blog/brahma-muhurta/" -%}
+  <entry>
+    <title>{{ post.title | xml_escape }}</title>
+    <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
+    <id>{{ post.url | absolute_url }}</id>
+    <updated>{{ post.last_modified_at | date_to_xmlschema }}</updated>
+    <summary>{{ post.description | xml_escape }}</summary>
+    <author><name>DailyBliss</name></author>
+  </entry>
+  {%- endunless -%}
+  {%- endfor -%}
+</feed>
