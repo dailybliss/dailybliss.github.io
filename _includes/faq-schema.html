@@ -1,0 +1,27 @@
+{%- comment -%}
+Auto-generates FAQPage JSON-LD from any page whose body contains
+<details class="faq-item"><summary>Q</summary> ... </details> blocks.
+No per-post edits needed; this reads the rendered {{ content }}.
+{%- endcomment -%}
+{%- if content contains 'class="faq-item"' -%}
+{%- assign faq_parts = content | split: '<details class="faq-item">' -%}
+{%- if faq_parts.size > 1 -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for part in faq_parts offset:1 -%}
+    {%- assign q = part | split: '<summary>' | last | split: '</summary>' | first | strip_html | replace: '&amp;', '&' | replace: '&mdash;', '—' | replace: '&ldquo;', '“' | replace: '&rdquo;', '”' | replace: '&rsquo;', '’' | replace: '&lsquo;', '‘' | replace: '&nbsp;', ' ' | replace: '&hellip;', '…' | strip -%}
+    {%- assign a = part | split: '</summary>' | last | split: '</details>' | first | strip_html | replace: '&amp;', '&' | replace: '&mdash;', '—' | replace: '&ldquo;', '“' | replace: '&rdquo;', '”' | replace: '&rsquo;', '’' | replace: '&lsquo;', '‘' | replace: '&nbsp;', ' ' | replace: '&hellip;', '…' | normalize_whitespace | strip -%}
+    {
+      "@type": "Question",
+      "name": {{ q | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ a | jsonify }} }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endif -%}
+{%- endif -%}
