@@ -512,6 +512,45 @@
   <main>
     {% include breadcrumbs.html %}
     {{ content }}
+    {%- if page.url contains "/brahma-muhurta/" -%}{%- unless page.url contains "/blog/" -%}
+    {%- comment -%} City-page enrichment: unique geo facts (from the page's own LAT/LON) + internal-link mesh via site.pages. No data file; no per-page edits. {%- endcomment -%}
+    {%- assign _city = page.title | remove: "Brahma Muhurta Time in " | split: " (" | first | strip -%}
+    <section style="max-width:720px;margin:30px auto 0;padding:0 24px;">
+      {%- if content contains "LAT=" -%}
+      {%- assign _lat = content | split: "LAT=" | last | split: "," | first | strip -%}
+      {%- assign _lon = content | split: "LON=" | last | split: "," | first | strip -%}
+      <div style="border:1px solid var(--lavender);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--ink-soft);background:rgba(255,255,255,0.4);">
+        <strong>{{ _city }} coordinates:</strong> {{ _lat }}&deg;, {{ _lon }}&deg;.
+        Because Brahma Muhurta is measured from local sunrise, {{ _city }}&rsquo;s exact window is specific to this latitude and shifts slightly each day.
+        <a href="https://www.openstreetmap.org/?mlat={{ _lat }}&amp;mlon={{ _lon }}#map=11/{{ _lat }}/{{ _lon }}" target="_blank" rel="nofollow noopener">View {{ _city }} on a map</a>.
+      </div>
+      <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Place","name":{{ _city | jsonify }},"geo":{"@type":"GeoCoordinates","latitude":"{{ _lat }}","longitude":"{{ _lon }}"},"url":"{{ site.url }}{{ page.url }}"}
+      </script>
+      {%- endif -%}
+
+      <h2 style="font-size:1.15rem;margin:24px 0 8px;">Brahma Muhurta time in other cities</h2>
+      <p style="font-size:14px;line-height:1.9;">
+      {%- assign _bm = site.pages | where_exp: "p", "p.url contains '/brahma-muhurta/'" | sort: "url" -%}
+      {%- assign _bm2 = _bm | concat: _bm -%}
+      {%- assign _shown = 0 -%}{%- assign _passed = false -%}
+      {%- for c in _bm2 -%}
+        {%- if _shown < 14 -%}
+          {%- if _passed and c.url != page.url -%}{%- unless c.url contains "/blog/" -%}
+            {%- assign _nm = c.title | remove: "Brahma Muhurta Time in " | split: " (" | first | strip -%}
+            <a href="{{ c.url }}">{{ _nm }}</a>{% unless _shown == 13 %} &middot; {% endunless %}
+            {%- assign _shown = _shown | plus: 1 -%}
+          {%- endunless -%}{%- endif -%}
+          {%- if c.url == page.url -%}{%- assign _passed = true -%}{%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      </p>
+      <p style="font-size:14px;">
+        <a href="{{ site.baseurl }}/blog/brahma-muhurta-time-by-city/">All Brahma Muhurta cities</a> &middot;
+        <a href="{{ site.baseurl }}/blog/brahma-muhurta-time-today-tomorrow/">Brahma Muhurta today &amp; tomorrow</a>
+      </p>
+    </section>
+    {%- endunless -%}{%- endif -%}
   </main>
   {% include footer.html %}
   {% include consent-banner.html %}
