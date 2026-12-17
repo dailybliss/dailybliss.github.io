@@ -514,6 +514,7 @@
     {% include breadcrumbs.html %}
     {{ content }}
     {%- if page.url contains "/blog/" and page.url != "/blog/" and page.url != "/blog/mantra/" and page.url != "/blog/brahma-muhurta/" -%}
+    {% include share.html %}
     <section style="max-width:720px;margin:36px auto 0;padding:0 24px;">
       <div style="border-top:1px solid var(--lavender);padding-top:18px;display:flex;gap:14px;align-items:flex-start;">
         <div style="flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Jost,system-ui,sans-serif;font-size:20px;line-height:1;">&#10022;</div>
