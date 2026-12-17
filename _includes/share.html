@@ -1,0 +1,53 @@
+{%- comment -%} Lightweight static share row for blog posts. No third-party scripts. {%- endcomment -%}
+{%- assign share_url = page.url | absolute_url -%}
+{%- assign share_title = page.title -%}
+{%- assign wa_text = share_title | append: " " | append: share_url | url_encode -%}
+<section style="max-width:720px;margin:34px auto 0;padding:0 24px;">
+  <div class="db-share" aria-label="Share this article">
+    <span class="db-share-label">Share</span>
+    <a class="db-share-btn" href="https://wa.me/?text={{ wa_text }}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
+    <a class="db-share-btn" href="https://t.me/share/url?url={{ share_url | url_encode }}&amp;text={{ share_title | url_encode }}" target="_blank" rel="noopener" aria-label="Share on Telegram">Telegram</a>
+    <a class="db-share-btn" href="https://twitter.com/intent/tweet?text={{ share_title | url_encode }}&amp;url={{ share_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+    <a class="db-share-btn" href="https://www.facebook.com/sharer/sharer.php?u={{ share_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook</a>
+    <button type="button" class="db-share-btn db-copy" data-url="{{ share_url }}" aria-label="Copy link">Copy link</button>
+    <button type="button" class="db-share-btn db-native" hidden aria-label="Share">Share&hellip;</button>
+  </div>
+</section>
+<style>
+.db-share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:18px;border-top:1px solid var(--lavender,rgba(160,130,200,0.3));}
+.db-share-label{font-size:.78rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--subtle,#5a4a7a);margin-right:2px;}
+.db-share-btn{font:inherit;font-size:.85rem;line-height:1;cursor:pointer;display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;border:1px solid var(--lavender,rgba(160,130,200,0.3));background:#fff;color:var(--ink,#2a1f4a);text-decoration:none;transition:border-color .15s ease,color .15s ease;}
+.db-share-btn:hover,.db-share-btn:focus-visible{border-color:var(--gold,#b07820);color:var(--gold-dim,#8a5c10);}
+.db-copy.copied{border-color:var(--gold,#b07820);color:var(--gold-dim,#8a5c10);}
+</style>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('.db-share');
+  for(var i=0;i<boxes.length;i++){
+    var box=boxes[i];
+    if(box.getAttribute('data-wired'))continue;
+    box.setAttribute('data-wired','1');
+    var copy=box.querySelector('.db-copy');
+    var native=box.querySelector('.db-native');
+    if(copy){
+      (function(btn){
+        btn.addEventListener('click',function(){
+          var url=btn.getAttribute('data-url');
+          var reset=function(){var o='Copy link';btn.textContent='Copied!';btn.classList.add('copied');setTimeout(function(){btn.textContent=o;btn.classList.remove('copied');},1600);};
+          if(navigator.clipboard&&navigator.clipboard.writeText){
+            navigator.clipboard.writeText(url).then(reset).catch(function(){window.prompt('Copy this link:',url);});
+          }else{window.prompt('Copy this link:',url);}
+        });
+      })(copy);
+    }
+    if(native&&navigator.share){
+      native.hidden=false;
+      (function(btn,url){
+        btn.addEventListener('click',function(){
+          navigator.share({title:document.title,url:url}).catch(function(){});
+        });
+      })(native, copy?copy.getAttribute('data-url'):location.href);
+    }
+  }
+})();
+</script>
