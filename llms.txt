@@ -12,7 +12,7 @@ DailyBliss publishes free browser tools, mobile apps, and in-depth guides. The t
 
 ## Free tools (browser-based, no sign-up)
 
-- [Brahma Muhurta Calculator](https://dailybliss.app/tools/brahma-muhurta/): Find today's Brahma Muhurta window for your exact location.
+- [Brahma Muhurta Calculator](https://dailybliss.app/tools/brahma-muhurta/): Find tomorrow's Brahma Muhurta window — search by city, use your GPS location, or enter coordinates.
 - [Brahma Muhurta Calendar](https://dailybliss.app/tools/brahma-muhurta-calendar/): Annual Brahma Muhurta times for any city in the world; supports `?city=<slug>` to open a specific city directly.
 - [Online Mantra Counter](https://dailybliss.app/tools/mantra-counter/): A free online japa counter — tap or press the spacebar to count, tracks rounds of 108.
 - [Mantra Library](https://dailybliss.app/tools/mantra-library/): A searchable library of classical mantras with Devanagari script, transliteration, pronunciation, and meaning.
