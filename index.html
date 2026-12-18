@@ -48,7 +48,7 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
     font-weight: 300;
   }
 
-  .apps-section { padding: 16px 0 60px; }
+  .apps-section { padding: 16px 0 48px; }
 
   .section-label {
     text-align: center;
@@ -136,6 +136,53 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
   }
   .home-app-cta::after { content: '→'; transition: transform 0.2s; }
   .app-card:hover .home-app-cta::after { transform: translateX(4px); }
+
+  /* Secondary link sections — free tools & guides */
+  .home-links-section { padding: 0 0 48px; }
+  .home-link-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .home-link-card {
+    display: block;
+    padding: 18px 20px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid var(--lavender);
+    border-radius: 14px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .home-link-card:hover {
+    border-color: rgba(160, 100, 20, 0.5);
+    transform: translateY(-2px);
+    opacity: 1;
+  }
+  .hl-title {
+    font-weight: 600;
+    color: var(--gold-dim);
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .hl-sub {
+    font-size: 13px;
+    color: var(--subtle);
+    line-height: 1.5;
+  }
+  .see-all-wrap { text-align: right; margin-top: 20px; padding-right: 40px; }
+  .see-all {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .see-all:hover { color: var(--gold); }
+  .see-all::after { content: ' →'; }
 </style>
 
 <div class="page">
@@ -156,10 +203,7 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
 
       <a class="app-card" href="{{ '/apps/serenerise/' | relative_url }}">
         <div class="home-app-icon">
-          <picture>
-            <source srcset="{{ '/assets/serenerise.webp' | relative_url }}" type="image/webp">
-            <img src="{{ '/assets/serenerise.jpg' | relative_url }}" alt="SereneRise" loading="lazy" decoding="async">
-          </picture>
+          <img src="{{ '/assets/serenerise.jpg' | relative_url }}" alt="SereneRise">
         </div>
         <div class="home-app-name">SereneRise</div>
         <div class="home-app-subtitle">Brahma Muhurta · Time &amp; Widget</div>
@@ -174,10 +218,7 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
       <!-- SERENEALARM — commented out while app is unavailable
       <a class="app-card" href="{{ '/apps/serenealarm/' | relative_url }}">
         <div class="home-app-icon">
-          <picture>
-            <source srcset="{{ '/assets/serenealarm.webp' | relative_url }}" type="image/webp">
-            <img src="{{ '/assets/serenealarm.jpg' | relative_url }}" alt="SereneAlarm" loading="lazy" decoding="async">
-          </picture>
+          <img src="{{ '/assets/serenealarm.jpg' | relative_url }}" alt="SereneAlarm">
         </div>
         <div class="home-app-name">SereneAlarm</div>
         <div class="home-app-subtitle">Brahma Muhurta · Alarm &amp; Widget</div>
@@ -191,10 +232,7 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
 
       <a class="app-card" href="{{ '/apps/mantracounter/' | relative_url }}">
         <div class="home-app-icon">
-          <picture>
-            <source srcset="{{ '/assets/mantracounter.webp' | relative_url }}" type="image/webp">
-            <img src="{{ '/assets/mantracounter.jpg' | relative_url }}" alt="MantraCounter" loading="lazy" decoding="async">
-          </picture>
+          <img src="{{ '/assets/mantracounter.jpg' | relative_url }}" alt="MantraCounter">
         </div>
         <div class="home-app-name">MantraCounter</div>
         <div class="home-app-subtitle">Japa &amp; Mantra Counter</div>
@@ -205,24 +243,50 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
         <span class="home-app-cta">Learn more</span>
       </a>
 
-      <a class="app-card" href="{{ '/apps/vedicwisdom/' | relative_url }}">
-        <div class="home-app-icon">
-          <picture>
-            <source srcset="{{ '/assets/vedicwisdom.webp' | relative_url }}" type="image/webp">
-            <img src="{{ '/assets/vedicwisdom.jpg' | relative_url }}" alt="Vedic Wisdom" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <div class="home-app-name">Vedic Wisdom</div>
-        <div class="home-app-subtitle">Daily Quote · Widget</div>
-        <p class="home-app-description">
-          One inspiring quote every day from the Bhagavad Gita,
-          Upanishads, Vivekananda, Buddha and Kabir.
-          Beautiful mobile home screen widget.
-        </p>
-        <span class="home-app-cta">Learn more</span>
-      </a>
-
     </div>
+    <div class="see-all-wrap"><a class="see-all" href="{{ '/apps/' | relative_url }}">See all apps</a></div>
+  </div>
+
+  <div class="home-links-section">
+    <div class="section-label">Free Tools</div>
+    <div class="home-link-grid">
+      <a class="home-link-card" href="{{ '/tools/brahma-muhurta/' | relative_url }}">
+        <div class="hl-title">Brahma Muhurta Calculator</div>
+        <div class="hl-sub">Find tomorrow's exact Brahma Muhurta time for your city or location.</div>
+      </a>
+      <a class="home-link-card" href="{{ '/tools/brahma-muhurta-calendar/' | relative_url }}">
+        <div class="hl-title">Brahma Muhurta Calendar</div>
+        <div class="hl-sub">A full year of Brahma Muhurta times for any city, free to download.</div>
+      </a>
+      <a class="home-link-card" href="{{ '/tools/mantra-counter/' | relative_url }}">
+        <div class="hl-title">Online Mantra Counter</div>
+        <div class="hl-sub">A free mantra counter online — tap or press the spacebar to count.</div>
+      </a>
+    </div>
+    <div class="see-all-wrap"><a class="see-all" href="{{ '/tools/' | relative_url }}">See all tools</a></div>
+  </div>
+
+  <div class="home-links-section">
+    <div class="section-label">Guides</div>
+    <div class="home-link-grid">
+      <a class="home-link-card" href="{{ '/blog/brahma-muhurta-time-today-tomorrow/' | relative_url }}">
+        <div class="hl-title">Brahma Muhurta Time — Today &amp; Tomorrow</div>
+        <div class="hl-sub">Today's and tomorrow's window, plus the next 7 days, for your location.</div>
+      </a>
+      <a class="home-link-card" href="{{ '/blog/brahma-muhurta-complete-guide/' | relative_url }}">
+        <div class="hl-title">Brahma Muhurta: The Complete Guide</div>
+        <div class="hl-sub">Meaning, timing, benefits, and how the Brahma Muhurta time is calculated.</div>
+      </a>
+      <a class="home-link-card" href="{{ '/blog/brahma-muhurta-time-by-city/' | relative_url }}">
+        <div class="hl-title">Brahma Muhurta Time by City</div>
+        <div class="hl-sub">Brahma Muhurta times for 135+ cities across India and abroad.</div>
+      </a>
+      <a class="home-link-card" href="{{ '/blog/japa-counter/' | relative_url }}">
+        <div class="hl-title">Japa Counter: Apps, Tools &amp; Malas</div>
+        <div class="hl-sub">Compare the best japa counter and mantra counter options.</div>
+      </a>
+    </div>
+    <div class="see-all-wrap"><a class="see-all" href="{{ '/blog/' | relative_url }}">See all guides</a></div>
   </div>
 
 </div>
