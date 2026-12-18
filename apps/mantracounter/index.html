@@ -1,7 +1,7 @@
 ---
 layout: default
-title: MantraCounter — Mantra Chanting & Tracker
-description: Enroll your mantras, set goals, chant with focus, and track your spiritual practice over time.
+title: MantraCounter — Japa Counter & Mantra Counter App
+description: MantraCounter is a free digital japa counter and mantra counter app. Keep a japa count for any mantra, track your japa mala count, set goals, and grow your practice.
 last_modified_at: 2026-09-28
 ---
 
@@ -45,27 +45,31 @@ function gtag_report_conversion(url) {
 
   <section class="app-hero">
     <div class="app-hero-icon">
-      <img src="{{ '/assets/mantracounter.jpg' | relative_url }}" alt="MantraCounter">
+      <picture>
+        <source srcset="{{ '/assets/mantracounter.webp' | relative_url }}" type="image/webp">
+        <img src="{{ '/assets/mantracounter.jpg' | relative_url }}" alt="MantraCounter" decoding="async" fetchpriority="high">
+      </picture>
     </div>
     <div class="app-hero-text">
       <div class="eyebrow">MantraCounter</div>
       <h1>Your mantra practice, tracked</h1>
       <p class="lede">
-        Enroll your mantras, set daily targets and lifetime goals,
-        chant with focus, and watch your practice grow over time.
+        MantraCounter is a free digital japa counter and mantra counter for your phone —
+        a japa mala counter and naam japa counter for any mantra you practice. Enroll your mantras,
+        keep a running japa count, set daily targets and lifetime goals, and watch your practice grow.
       </p>
       <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:4px;">
         <a href="https://play.google.com/store/apps/details?id=com.dailybliss.mantracounter"
            target="_blank" rel="noopener" aria-label="Get MantraCounter on Google Play"
            onclick="gtag_report_conversion();">
           <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-               alt="Get it on Google Play" height="56" style="display:block;">
+               alt="Get it on Google Play" height="56" loading="lazy" decoding="async" style="display:block;">
         </a>
         <a href="https://apps.apple.com/us/app/mantra-counter-japa-tracker/id6783311196"
            target="_blank" rel="noopener" aria-label="Download MantraCounter on the App Store"
            onclick="gtag_report_conversion();">
           <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
-               alt="Download on the App Store" height="44" style="display:block;">
+               alt="Download on the App Store" height="44" loading="lazy" decoding="async" style="display:block;">
         </a>
         <a href="{{ '/apps/mantracounter/privacy/' | relative_url }}" class="btn btn-ghost">
           Privacy Policy
@@ -118,6 +122,16 @@ function gtag_report_conversion(url) {
   </div>
 
   <h2>Frequently asked questions</h2>
+
+  <details class="faq-item">
+    <summary>Is MantraCounter a japa counter or a mantra counter?</summary>
+    <p>
+      Both — they're names for the same practice. MantraCounter works as a japa counter, a mantra
+      counter, a naam japa counter, and a digital japa mala counter in one app. "Mantra jaap counter"
+      means the same thing — <em>jaap</em> is simply the Hindi spelling of <em>japa</em>. If you'd rather
+      count in a browser, use our free <a href="{{ '/tools/mantra-counter/' | relative_url }}">mantra counter online</a>.
+    </p>
+  </details>
 
   <details class="faq-item">
     <summary>What is a mantra enrollment?</summary>
