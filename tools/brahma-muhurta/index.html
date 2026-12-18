@@ -29,6 +29,20 @@ last_modified_at: 2026-07-01
 
     <div id="tool-error" style="display:none; color:#a04040;"></div>
 
+    <div class="tool-row" style="justify-content:flex-start;">
+      <div style="position:relative; flex:1; max-width:360px;">
+        <input type="text" id="city-input" placeholder="Search a city…"
+               autocomplete="off" style="width:100%;"
+               oninput="onCityInput(this.value)" onfocus="onCityInput(this.value)">
+        <div id="city-dropdown"
+             style="display:none; position:absolute; top:100%; left:0; right:0;
+                    background:rgba(255,255,255,0.95); border:1px solid var(--lavender);
+                    border-top:none; border-radius:0 0 12px 12px; max-height:220px;
+                    overflow-y:auto; z-index:50; box-shadow: 0 8px 24px rgba(0,0,0,0.08);">
+        </div>
+      </div>
+    </div>
+
     <div class="tool-row">
       <button class="btn" onclick="useGeolocation()">Use my location</button>
       <button class="btn btn-ghost" onclick="toggleManual()">Enter coordinates</button>
@@ -174,6 +188,7 @@ function useGeolocation() {
   loading.textContent = 'Locating…';
   loading.style.display = 'block';
   err.style.display = 'none';
+  document.getElementById('city-input').value = '';
 
   if (!navigator.geolocation) {
     err.textContent = 'Your browser does not support geolocation. Please enter coordinates manually.';
@@ -212,12 +227,63 @@ function calculateManual() {
     return;
   }
   document.getElementById('tool-loading').style.display = 'none';
+  document.getElementById('city-input').value = '';
   showResult(lat, lon, lat.toFixed(3) + '°, ' + lon.toFixed(3) + '°');
 }
 
 // Auto-attempt on load — but don't block page if denied
-window.addEventListener('load', () => {
-  // Default to Kolkata until the user picks their own location or coordinates.
-  showResult(22.573, 88.364, 'Kolkata');
+// ---------- City search ----------
+let CITIES = [];
+async function loadCities() {
+  try {
+    const resp = await fetch('{{ "/assets/cities.json" | relative_url }}');
+    CITIES = await resp.json();
+  } catch(e) { console.error('Failed to load cities:', e); }
+}
+
+function onCityInput(val) {
+  const dd = document.getElementById('city-dropdown');
+  if (!val || val.length < 2) { dd.style.display = 'none'; return; }
+  const q = val.toLowerCase();
+  const matches = CITIES.filter(c => c[0].toLowerCase().includes(q)).slice(0, 12);
+  if (matches.length === 0) { dd.style.display = 'none'; return; }
+  dd.innerHTML = matches.map((c, i) =>
+    `<div style="padding:10px 16px; cursor:pointer; border-bottom:1px solid rgba(160,130,200,0.08);
+                 font-size:14px; color:var(--ink); transition:background 0.15s;"
+          onmouseenter="this.style.background='rgba(176,120,32,0.06)'"
+          onmouseleave="this.style.background='transparent'"
+          onclick="selectCity(${i})">${c[0]}, <span style="color:var(--subtle)">${c[1]}</span></div>`
+  ).join('');
+  dd.style.display = 'block';
+  dd._matches = matches;
+}
+
+function selectCity(idx) {
+  const dd = document.getElementById('city-dropdown');
+  const city = dd._matches[idx];
+  document.getElementById('city-input').value = city[0] + ', ' + city[1];
+  dd.style.display = 'none';
+  showResult(city[2], city[3], city[0]);
+}
+
+// Close dropdown on outside click
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('#city-input') && !e.target.closest('#city-dropdown')) {
+    const dd = document.getElementById('city-dropdown');
+    if (dd) dd.style.display = 'none';
+  }
+});
+
+// ---------- Init ----------
+window.addEventListener('load', async () => {
+  await loadCities();
+  // Default to Kolkata until the user picks a city, their location, or coordinates.
+  const k = CITIES.find(c => c[0] === 'Kolkata');
+  if (k) {
+    document.getElementById('city-input').value = k[0] + ', ' + k[1];
+    showResult(k[2], k[3], k[0]);
+  } else {
+    showResult(22.573, 88.364, 'Kolkata');
+  }
 });
 </script>
