@@ -217,9 +217,7 @@ function calculateManual() {
 
 // Auto-attempt on load — but don't block page if denied
 window.addEventListener('load', () => {
-  // Don't auto-request on load (would be an abrupt permission prompt).
-  // Show prompt state; user clicks to grant.
-  document.getElementById('tool-loading').textContent =
-    'Tap "Use my location" to begin.';
+  // Default to Kolkata until the user picks their own location or coordinates.
+  showResult(22.573, 88.364, 'Kolkata');
 });
 </script>
