@@ -156,7 +156,10 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
 
       <a class="app-card" href="{{ '/apps/serenerise/' | relative_url }}">
         <div class="home-app-icon">
-          <img src="{{ '/assets/serenerise.jpg' | relative_url }}" alt="SereneRise">
+          <picture>
+            <source srcset="{{ '/assets/serenerise.webp' | relative_url }}" type="image/webp">
+            <img src="{{ '/assets/serenerise.jpg' | relative_url }}" alt="SereneRise" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="home-app-name">SereneRise</div>
         <div class="home-app-subtitle">Brahma Muhurta · Time &amp; Widget</div>
@@ -171,7 +174,10 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
       <!-- SERENEALARM — commented out while app is unavailable
       <a class="app-card" href="{{ '/apps/serenealarm/' | relative_url }}">
         <div class="home-app-icon">
-          <img src="{{ '/assets/serenealarm.jpg' | relative_url }}" alt="SereneAlarm">
+          <picture>
+            <source srcset="{{ '/assets/serenealarm.webp' | relative_url }}" type="image/webp">
+            <img src="{{ '/assets/serenealarm.jpg' | relative_url }}" alt="SereneAlarm" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="home-app-name">SereneAlarm</div>
         <div class="home-app-subtitle">Brahma Muhurta · Alarm &amp; Widget</div>
@@ -185,20 +191,26 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
 
       <a class="app-card" href="{{ '/apps/mantracounter/' | relative_url }}">
         <div class="home-app-icon">
-          <img src="{{ '/assets/mantracounter.jpg' | relative_url }}" alt="MantraCounter">
+          <picture>
+            <source srcset="{{ '/assets/mantracounter.webp' | relative_url }}" type="image/webp">
+            <img src="{{ '/assets/mantracounter.jpg' | relative_url }}" alt="MantraCounter" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="home-app-name">MantraCounter</div>
-        <div class="home-app-subtitle">Mantra Chanting · Tracker</div>
+        <div class="home-app-subtitle">Japa &amp; Mantra Counter</div>
         <p class="home-app-description">
-          Enroll your mantras, set daily targets and lifetime goals,
-          chant with focus, and track your practice over time.
+          A free digital japa counter and mantra counter — count naam japa and
+          mala rounds, set daily and lifetime goals, and track your practice.
         </p>
         <span class="home-app-cta">Learn more</span>
       </a>
 
       <a class="app-card" href="{{ '/apps/vedicwisdom/' | relative_url }}">
         <div class="home-app-icon">
-          <img src="{{ '/assets/vedicwisdom.jpg' | relative_url }}" alt="Vedic Wisdom">
+          <picture>
+            <source srcset="{{ '/assets/vedicwisdom.webp' | relative_url }}" type="image/webp">
+            <img src="{{ '/assets/vedicwisdom.jpg' | relative_url }}" alt="Vedic Wisdom" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="home-app-name">Vedic Wisdom</div>
         <div class="home-app-subtitle">Daily Quote · Widget</div>
