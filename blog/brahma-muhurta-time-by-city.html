@@ -6,6 +6,23 @@ last_modified_at: 2026-07-04
 ---
 
 <article class="page content">
+  <style>
+    .geo-accordion { border-top: 1px solid var(--lavender,#d9cfe8); }
+    .geo-accordion:last-of-type { border-bottom: 1px solid var(--lavender,#d9cfe8); }
+    .geo-accordion > summary {
+      list-style: none; cursor: pointer; position: relative; padding: 14px 34px 14px 0;
+    }
+    .geo-accordion > summary::-webkit-details-marker { display: none; }
+    .geo-accordion > summary h2 { display: inline; margin: 0; }
+    .geo-accordion > summary::after {
+      content: '+'; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+      font-size: 26px; font-weight: 300; color: var(--gold,#b07820); line-height: 1;
+    }
+    .geo-accordion[open] > summary::after { content: '\2212'; }
+    .geo-accordion > summary:hover h2 { color: var(--gold-dim,#8a5c10); }
+    .geo-count { font-size: 13px; font-weight: 400; color: var(--subtle,#5a4a7a); letter-spacing: normal; }
+    .geo-accordion .post-list { margin-top: 2px; }
+  </style>
   <div class="eyebrow">Brahma Muhurta</div>
   <h1>Brahma Muhurta Time by City</h1>
   <p class="lede">
@@ -22,8 +39,9 @@ last_modified_at: 2026-07-04
     <a href="{{ '/tools/brahma-muhurta/' | relative_url }}" class="btn">Open the calculator →</a>
   </div>
 
-  <h2>India</h2>
-  <ul class="post-list">
+  <details class="geo-accordion" open>
+    <summary><h2>India <span class="geo-count">101 cities</span></h2></summary>
+    <ul class="post-list">
         <li><a href="{{ '/brahma-muhurta/agra/' | relative_url }}"><h3>Agra</h3><p>Brahma Muhurta time today &amp; tomorrow in Agra, Uttar Pradesh.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/ahmedabad/' | relative_url }}"><h3>Ahmedabad</h3><p>Brahma Muhurta time today &amp; tomorrow in Ahmedabad, Gujarat.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/ambala/' | relative_url }}"><h3>Ambala</h3><p>Brahma Muhurta time today &amp; tomorrow in Ambala, Haryana.</p></a></li>
@@ -126,9 +144,11 @@ last_modified_at: 2026-07-04
     <li><a href="{{ '/brahma-muhurta/warangal/' | relative_url }}"><h3>Warangal</h3><p>Brahma Muhurta time today &amp; tomorrow in Warangal, Telangana.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/yamunanagar/' | relative_url }}"><h3>Yamunanagar</h3><p>Brahma Muhurta time today &amp; tomorrow in Yamunanagar, Haryana.</p></a></li>
   </ul>
+  </details>
 
-  <h2>North America</h2>
-  <ul class="post-list">
+  <details class="geo-accordion">
+    <summary><h2>North America <span class="geo-count">12 cities</span></h2></summary>
+    <ul class="post-list">
         <li><a href="{{ '/brahma-muhurta/atlanta/' | relative_url }}"><h3>Atlanta</h3><p>Brahma Muhurta time today &amp; tomorrow in Atlanta.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/chicago/' | relative_url }}"><h3>Chicago</h3><p>Brahma Muhurta time today &amp; tomorrow in Chicago.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/dallas/' | relative_url }}"><h3>Dallas</h3><p>Brahma Muhurta time today &amp; tomorrow in Dallas.</p></a></li>
@@ -142,9 +162,11 @@ last_modified_at: 2026-07-04
     <li><a href="{{ '/brahma-muhurta/vancouver/' | relative_url }}"><h3>Vancouver</h3><p>Brahma Muhurta time today &amp; tomorrow in Vancouver.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/washington-dc/' | relative_url }}"><h3>Washington DC</h3><p>Brahma Muhurta time today &amp; tomorrow in the DC area.</p></a></li>
   </ul>
+  </details>
 
-  <h2>Australia &amp; New Zealand</h2>
-  <ul class="post-list">
+  <details class="geo-accordion">
+    <summary><h2>Australia &amp; New Zealand <span class="geo-count">8 cities</span></h2></summary>
+    <ul class="post-list">
         <li><a href="{{ '/brahma-muhurta/adelaide/' | relative_url }}"><h3>Adelaide</h3><p>Brahma Muhurta time today &amp; tomorrow in Adelaide.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/auckland/' | relative_url }}"><h3>Auckland</h3><p>Brahma Muhurta time today &amp; tomorrow in Auckland.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/brisbane/' | relative_url }}"><h3>Brisbane</h3><p>Brahma Muhurta time today &amp; tomorrow in Brisbane.</p></a></li>
@@ -154,9 +176,11 @@ last_modified_at: 2026-07-04
     <li><a href="{{ '/brahma-muhurta/sydney/' | relative_url }}"><h3>Sydney</h3><p>Brahma Muhurta time today &amp; tomorrow in Sydney.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/wellington/' | relative_url }}"><h3>Wellington</h3><p>Brahma Muhurta time today &amp; tomorrow in Wellington.</p></a></li>
   </ul>
+  </details>
 
-  <h2>UK, Ireland, Europe &amp; Scandinavia</h2>
-  <ul class="post-list">
+  <details class="geo-accordion">
+    <summary><h2>UK, Ireland, Europe &amp; Scandinavia <span class="geo-count">14 cities</span></h2></summary>
+    <ul class="post-list">
         <li><a href="{{ '/brahma-muhurta/amsterdam/' | relative_url }}"><h3>Amsterdam</h3><p>Brahma Muhurta time today &amp; tomorrow in Amsterdam.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/berlin/' | relative_url }}"><h3>Berlin</h3><p>Brahma Muhurta time today &amp; tomorrow in Berlin.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/birmingham/' | relative_url }}"><h3>Birmingham</h3><p>Brahma Muhurta time today &amp; tomorrow in Birmingham.</p></a></li>
@@ -172,6 +196,7 @@ last_modified_at: 2026-07-04
     <li><a href="{{ '/brahma-muhurta/stockholm/' | relative_url }}"><h3>Stockholm</h3><p>Brahma Muhurta time today &amp; tomorrow in Stockholm.</p></a></li>
     <li><a href="{{ '/brahma-muhurta/zurich/' | relative_url }}"><h3>Zurich</h3><p>Brahma Muhurta time today &amp; tomorrow in Zurich.</p></a></li>
   </ul>
+  </details>
 
 <div style="margin-top:32px;">
   <h2>Related</h2>
