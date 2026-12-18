@@ -514,7 +514,7 @@ function copyLink() {
 function loadFromURL() {
   const params = new URLSearchParams(window.location.search);
   const citySlug = params.get('city');
-  if (!citySlug) return;
+  if (!citySlug) return false;
   // Match using the same slug rule the links are built with (spaces -> hyphens),
   // so names with spaces (Navi Mumbai) and hyphens (Hubli-Dharwad) both round-trip.
   const toSlug = s => s.toLowerCase().replace(/\s+/g, '-');
@@ -532,12 +532,23 @@ function loadFromURL() {
   if (match) {
     document.getElementById('city-input').value = match[0] + ', ' + match[1];
     generateCalendar(match[0] + ', ' + match[1], match[2], match[3], match[4]);
+    return true;
+  }
+  return false;
+}
+
+// Default to Kolkata when the user hasn't chosen a city (no ?city= and none matched).
+function loadDefaultCity() {
+  const match = CITIES.find(c => c[0] === 'Kolkata');
+  if (match) {
+    document.getElementById('city-input').value = match[0] + ', ' + match[1];
+    generateCalendar(match[0] + ', ' + match[1], match[2], match[3], match[4]);
   }
 }
 
 // ---------- Init ----------
 window.addEventListener('load', async () => {
   await loadCities();
-  loadFromURL();
+  if (!loadFromURL()) loadDefaultCity();
 });
 </script>
