@@ -7,7 +7,7 @@ DailyBliss publishes free browser tools, mobile apps, and in-depth guides. The t
 ## Apps
 
 - [SereneRise](https://dailybliss.app/apps/serenerise/): Calculates the exact daily Brahma Muhurta time for the user's precise location and shows it on a mobile home-screen widget. Free to download, works worldwide, Android and iOS.
-- [MantraCounter](https://dailybliss.app/apps/mantracounter/): A digital japa and mantra counter — enroll any mantra or divine name, set daily and lifetime goals, count rounds of 108, and track practice over time. Free, private, Android and iOS.
+- [MantraCounter](https://dailybliss.app/apps/mantracounter/): A digital japa, naam japa, and mantra counter — enroll any mantra or divine name, set daily and lifetime goals, count rounds of 108, and track practice over time. Free, private, Android and iOS.
 - [Vedic Wisdom](https://dailybliss.app/apps/vedicwisdom/): A daily-quote widget with one verse each day from the Bhagavad Gita, Upanishads, Vivekananda, Buddha, and Kabir. Android.
 
 ## Free tools (browser-based, no sign-up)
@@ -20,8 +20,8 @@ DailyBliss publishes free browser tools, mobile apps, and in-depth guides. The t
 ## Brahma Muhurta guides
 
 - [Brahma Muhurta: Meaning, Time, Benefits & Do's & Don'ts](https://dailybliss.app/blog/brahma-muhurta-complete-guide/): The complete pillar guide — meaning, exact timing, how to calculate it, and benefits.
-- [Brahma Muhurta Time — Today & Tomorrow](https://dailybliss.app/blog/brahma-muhurta-time-today-tomorrow/): Find your Brahma Muhurta window for today and tomorrow at your exact location.
-- [Brahma Muhurta Time by City](https://dailybliss.app/blog/brahma-muhurta-time-by-city/): Index of Brahma Muhurta times for 135+ cities across India and abroad (each city has its own page at /brahma-muhurta/<city>/).
+- [Brahma Muhurta Time — Today & Tomorrow](https://dailybliss.app/blog/brahma-muhurta-time-today-tomorrow/): Brahma Muhurta time for today, tomorrow, and the next 7 days — shown for a default city, with the option to search for a city or grant location access. Links on to the full-year Brahma Muhurta calendar for the selected location and to the calculator (for entering exact latitude/longitude), and includes a full explainer covering Brahma Muhurta and how its time is calculated.
+- [Brahma Muhurta Time by City](https://dailybliss.app/blog/brahma-muhurta-time-by-city/): Index of Brahma Muhurta times for 135+ cities across India and abroad. Each city has its own page at /brahma-muhurta/<city>/ that shows that city's Brahma Muhurta window for today, tomorrow, and the next 7 days, calculated automatically from the city's local sunrise (no input needed).
 - [What is Brahma Muhurta?](https://dailybliss.app/blog/what-is-brahma-muhurta/): The pre-dawn hour described in the Vedas and why it still matters.
 - [What to Do in Brahma Muhurta](https://dailybliss.app/blog/brahma-muhurta-practices/): A practical routine — yoga, pranayama, meditation, and more.
 - [Brahma Muhurta Meditation](https://dailybliss.app/blog/brahma-muhurta-meditation/): How and why to meditate in the Brahma Muhurta window, with benefits.
