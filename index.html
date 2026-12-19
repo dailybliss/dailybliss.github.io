@@ -146,6 +146,10 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
     max-width: 900px;
     margin: 0 auto;
   }
+  .home-link-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 600px) {
+    .home-link-grid.cols-3 { grid-template-columns: 1fr; }
+  }
   .home-link-card {
     display: block;
     padding: 18px 20px;
@@ -251,7 +255,7 @@ description: Thoughtfully crafted apps for your spiritual wellness — rooted in
 
   <div class="home-links-section">
     <div class="section-label">Free Tools</div>
-    <div class="home-link-grid">
+    <div class="home-link-grid cols-3">
       <a class="home-link-card" href="{{ '/tools/brahma-muhurta/' | relative_url }}">
         <div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2.5"/><path d="M4.5 9 6 10.5"/><path d="M19.5 9 18 10.5"/><path d="M2 17h3"/><path d="M19 17h3"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/><path d="M2 21h20"/></svg></div>
         <div class="hl-title">Brahma Muhurta Calculator</div>
