@@ -3,6 +3,8 @@ name: Deploy Jekyll site to GitHub Pages
 on:
   push:
     branches: ["main"]
+  schedule:
+    - cron: '30 22 * * *'   # 22:30 UTC = 04:00 IST — daily refresh of today/tomorrow times
   workflow_dispatch:
 
 permissions:
@@ -29,6 +31,14 @@ jobs:
         with:
           source: ./
           destination: ./_site
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Pre-render city pages (inject real Brahma Muhurta times)
+        run: python3 .github/scripts/prerender_cities.py ./_site/brahma-muhurta
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
