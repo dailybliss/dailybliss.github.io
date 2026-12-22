@@ -17,13 +17,15 @@ exclude:
 plugins:
   - jekyll-sitemap
 
-# Give the programmatic city pages a last-modified date so jekyll-sitemap
-# emits <lastmod> for them (they have no per-page date of their own).
+# Give the programmatic city pages a last-modified date + daily change frequency
+# so jekyll-sitemap emits <lastmod> and <changefreq> for them.
 defaults:
   - scope:
       path: "brahma-muhurta"
     values:
       last_modified_at: 2026-12-16
+      changefreq: daily
+      priority: 0.7
 
 # Site-wide values usable in templates as site.data.*
 nav:
