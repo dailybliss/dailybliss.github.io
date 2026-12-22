@@ -32,6 +32,9 @@ jobs:
           source: ./
           destination: ./_site
 
+      - name: Make built site writable
+        run: sudo chown -R "$(id -u):$(id -g)" ./_site
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
