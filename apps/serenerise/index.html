@@ -45,7 +45,10 @@ function gtag_report_conversion(url) {
 
   <section class="app-hero">
     <div class="app-hero-icon">
-      <img src="{{ '/assets/serenerise.jpg' | relative_url }}" alt="SereneRise">
+      <picture>
+        <source srcset="{{ '/assets/serenerise.webp' | relative_url }}" type="image/webp">
+        <img src="{{ '/assets/serenerise.jpg' | relative_url }}" alt="SereneRise" decoding="async" fetchpriority="high">
+      </picture>
     </div>
     <div class="app-hero-text">
       <div class="eyebrow">SereneRise</div>
@@ -54,18 +57,26 @@ function gtag_report_conversion(url) {
         Precise daily Brahma Muhurta times for your exact location.
         Works anywhere in the world, on Android and iOS.
       </p>
+      <div style="display:flex; align-items:center; gap:8px; margin-top:14px;" role="img" aria-label="Rated 4.77 out of 5 on Google Play">
+        <span style="position:relative; display:inline-block; font-size:18px; line-height:1; letter-spacing:2px; font-family:Arial,Helvetica,sans-serif;">
+          <span style="color:rgba(160,130,200,0.35);">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span style="position:absolute; left:0; top:0; width:95.4%; overflow:hidden; white-space:nowrap; color:var(--gold,#b07820);">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </span>
+        <span style="font-weight:600; color:var(--ink,#2a1f4a); font-size:15px;">4.77</span>
+        <span style="color:var(--subtle,#5a4a7a); font-size:13px;">on Google Play</span>
+      </div>
       <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:4px;">
         <a href="https://play.google.com/store/apps/details?id=com.dailybliss.serenerise"
            target="_blank" rel="noopener" aria-label="Get SereneRise on Google Play"
            onclick="gtag_report_conversion();">
           <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-               alt="Get it on Google Play" height="56" style="display:block;">
+               alt="Get it on Google Play" height="56" loading="lazy" decoding="async" style="display:block;">
         </a>
         <a href="https://apps.apple.com/us/app/serenerise/id6767189781"
            target="_blank" rel="noopener" aria-label="Download SereneRise on the App Store"
            onclick="gtag_report_conversion();">
           <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
-               alt="Download on the App Store" height="44" style="display:block;">
+               alt="Download on the App Store" height="44" loading="lazy" decoding="async" style="display:block;">
         </a>
         <a href="{{ '/apps/serenerise/privacy/' | relative_url }}" class="btn btn-ghost">
           Privacy Policy
