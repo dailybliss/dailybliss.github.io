@@ -94,6 +94,29 @@ def prerender(path):
     open(path, 'w', encoding='utf-8').write(s)
     return True
 
+def update_sitemap(site_root):
+    """Set <lastmod> to today's date for city-page URLs in the built sitemap.xml."""
+    sm = os.path.join(site_root, 'sitemap.xml')
+    if not os.path.exists(sm):
+        print("  (no sitemap.xml found, skipping lastmod update)"); return
+    today = datetime.now(ZoneInfo('Asia/Kolkata')).strftime('%Y-%m-%d')
+    s = open(sm, encoding='utf-8').read()
+    n = 0
+    def fix(block):
+        nonlocal n
+        loc = re.search(r'<loc>(.*?)</loc>', block)
+        if not loc: return block
+        u = loc.group(1)
+        if '/brahma-muhurta/' not in u or '/tools/' in u or '/blog/' in u:
+            return block
+        n += 1
+        if '<lastmod>' in block:
+            return re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{today}</lastmod>', block)
+        return block.replace('</loc>', f'</loc><lastmod>{today}</lastmod>', 1)
+    s = re.sub(r'<url>.*?</url>', lambda m: fix(m.group(0)), s, flags=re.S)
+    open(sm, 'w', encoding='utf-8').write(s)
+    print(f"  sitemap: set <lastmod>={today} on {n} city URLs")
+
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else './_site/brahma-muhurta'
     files = glob.glob(os.path.join(root, '**', '*.html'), recursive=True)
@@ -104,6 +127,7 @@ def main():
         except Exception as e:
             print(f"  skip {f}: {e}")
     print(f"pre-rendered {done} city pages under {root}")
+    update_sitemap(os.path.dirname(root.rstrip('/')))
 
 if __name__ == '__main__':
     main()
