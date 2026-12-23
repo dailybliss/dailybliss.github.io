@@ -543,27 +543,36 @@
       </script>
       {%- endif -%}
 
-      <h2 style="font-size:1.15rem;margin:24px 0 8px;">Brahma Muhurta time in other cities</h2>
+      <h2 style="font-size:1.15rem;margin:24px 0 8px;">Brahma Muhurta time in nearby cities</h2>
+      {%- assign _slug = page.url | split: '/brahma-muhurta/' | last | remove: '/' -%}
+      {%- assign _near = site.data.nearby[_slug] -%}
+      {%- if _near -%}
       <p style="font-size:14px;line-height:1.9;">
-      {%- assign _bm = site.pages | where_exp: "p", "p.url contains '/brahma-muhurta/'" | sort: "url" -%}
-      {%- assign _bm2 = _bm | concat: _bm -%}
-      {%- assign _shown = 0 -%}{%- assign _passed = false -%}
-      {%- for c in _bm2 -%}
-        {%- if _shown < 14 -%}
-          {%- if _passed and c.url != page.url -%}{%- unless c.url contains "/blog/" -%}
-            {%- assign _nm = c.title | remove: "Brahma Muhurta Time in " | split: " (" | first | strip -%}
-            <a href="{{ c.url }}">{{ _nm }}</a>{% unless _shown == 13 %} &middot; {% endunless %}
-            {%- assign _shown = _shown | plus: 1 -%}
-          {%- endunless -%}{%- endif -%}
-          {%- if c.url == page.url -%}{%- assign _passed = true -%}{%- endif -%}
-        {%- endif -%}
-      {%- endfor -%}
+        {%- for c in _near -%}
+        <a href="{{ site.baseurl }}/brahma-muhurta/{{ c.slug }}/">{{ c.name }}</a>{% unless forloop.last %} &middot; {% endunless %}
+        {%- endfor -%}
       </p>
-      <p style="font-size:14px;">
-        <a href="{{ site.baseurl }}/blog/brahma-muhurta-time-by-city/">All Brahma Muhurta cities</a> &middot;
-        <a href="{{ site.baseurl }}/blog/brahma-muhurta-time-today-tomorrow/">Brahma Muhurta today &amp; tomorrow</a> &middot;
-        <a href="{{ site.baseurl }}/blog/brahma-muhurta-complete-guide/">The complete guide</a>
-      </p>
+      {%- endif -%}
+      <h3 style="font-size:1.05rem;margin:28px 0 8px;color:var(--ink);">Related Links</h3>
+      <ul style="font-size:14px;line-height:1.7;margin:0;padding-left:20px;">
+        <li><a href="{{ site.baseurl }}/blog/brahma-muhurta-time-by-city/">Browse Today &amp; Tomorrow&rsquo;s Brahma Muhurta for All 140+ Cities (Updated Daily)</a></li>
+        <li><a href="{{ site.baseurl }}/tools/brahma-muhurta/">Calculate Tomorrow&rsquo;s Brahma Muhurta for Your Exact GPS Location</a></li>
+        <li><a href="{{ site.baseurl }}/tools/brahma-muhurta-calendar/">See &amp; Share a Full-Year Brahma Muhurta Calendar</a></li>
+      </ul>
+
+      <h3 style="font-size:1.05rem;margin:22px 0 8px;color:var(--ink);">Read More</h3>
+      <ul style="font-size:14px;line-height:1.7;margin:0;padding-left:20px;">
+        <li><a href="{{ site.baseurl }}/blog/brahma-muhurta-complete-guide/">The Complete Guide to Brahma Muhurta</a></li>
+        <li><a href="{{ site.baseurl }}/blog/brahma-muhurta-practices/">Brahma Muhurta Practices: What to Do &amp; Why</a></li>
+        <li><a href="{{ site.baseurl }}/blog/science-of-brahma-muhurta/">The Science of Brahma Muhurta</a></li>
+      </ul>
+
+      <h3 style="font-size:1.05rem;margin:22px 0 8px;color:var(--ink);">References</h3>
+      <ul style="font-size:14px;line-height:1.7;margin:0;padding-left:20px;">
+        <li><a href="https://gml.noaa.gov/grad/solcalc/" target="_blank" rel="noopener">NOAA Solar Calculator</a> <span style="color:var(--subtle);">&mdash; sunrise &amp; solar-position data</span></li>
+        <li><a href="https://www.timeanddate.com/sun/" target="_blank" rel="noopener">timeanddate.com</a> <span style="color:var(--subtle);">&mdash; sunrise &amp; sunset times worldwide</span></li>
+        <li><a href="https://en.wikipedia.org/wiki/Brahmamuhurta" target="_blank" rel="noopener">Brahma Muhurta</a> <span style="color:var(--subtle);">&mdash; Wikipedia</span></li>
+      </ul>
     </section>
     {%- endunless -%}{%- endif -%}
   </main>
