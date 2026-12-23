@@ -1,0 +1,1272 @@
+# Precomputed nearest cities per slug (by great-circle distance). Generated; do not hand-edit.
+# Used by _layouts/default.html for the 'nearby cities' links on city pages.
+
+adelaide:
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: canberra, name: "Canberra" }
+  - { slug: sydney, name: "Sydney" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: perth, name: "Perth" }
+  - { slug: wellington, name: "Wellington" }
+  - { slug: auckland, name: "Auckland" }
+  - { slug: thiruvananthapuram, name: "Thiruvananthapuram" }
+agra:
+  - { slug: gwalior, name: "Gwalior" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: noida, name: "Noida" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: moradabad, name: "Moradabad" }
+ahmedabad:
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: bhavnagar, name: "Bhavnagar" }
+  - { slug: rajkot, name: "Rajkot" }
+  - { slug: surat, name: "Surat" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: jamnagar, name: "Jamnagar" }
+  - { slug: indore, name: "Indore" }
+ambala:
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: karnal, name: "Karnal" }
+  - { slug: ludhiana, name: "Ludhiana" }
+  - { slug: jalandhar, name: "Jalandhar" }
+  - { slug: sonipat, name: "Sonipat" }
+amravati:
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: jalgaon, name: "Jalgaon" }
+  - { slug: nizamabad, name: "Nizamabad" }
+  - { slug: bhopal, name: "Bhopal" }
+  - { slug: aurangabad, name: "Aurangabad" }
+  - { slug: indore, name: "Indore" }
+  - { slug: latur, name: "Latur" }
+amritsar:
+  - { slug: jalandhar, name: "Jalandhar" }
+  - { slug: ludhiana, name: "Ludhiana" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: hisar, name: "Hisar" }
+amsterdam:
+  - { slug: london, name: "London" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: leicester, name: "Leicester" }
+  - { slug: paris, name: "Paris" }
+  - { slug: birmingham, name: "Birmingham" }
+  - { slug: manchester, name: "Manchester" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: zurich, name: "Zurich" }
+anantapur:
+  - { slug: kadapa, name: "Kadapa" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: mysuru, name: "Mysuru" }
+asansol:
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: patna, name: "Patna" }
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: bhubaneswar, name: "Bhubaneswar" }
+atlanta:
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: houston, name: "Houston" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: edison, name: "Edison" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: new-york, name: "New York" }
+  - { slug: mexico-city, name: "Mexico City" }
+auckland:
+  - { slug: wellington, name: "Wellington" }
+  - { slug: sydney, name: "Sydney" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: canberra, name: "Canberra" }
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: perth, name: "Perth" }
+  - { slug: los-angeles, name: "Los Angeles" }
+aurangabad:
+  - { slug: malegaon, name: "Malegaon" }
+  - { slug: jalgaon, name: "Jalgaon" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: latur, name: "Latur" }
+  - { slug: pune, name: "Pune" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+belagavi:
+  - { slug: goa, name: "Goa" }
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: kolhapur, name: "Kolhapur" }
+  - { slug: sangli, name: "Sangli" }
+  - { slug: satara, name: "Satara" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: pune, name: "Pune" }
+bengaluru:
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: salem, name: "Salem" }
+  - { slug: anantapur, name: "Anantapur" }
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: kadapa, name: "Kadapa" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: puducherry, name: "Puducherry" }
+berlin:
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: zurich, name: "Zurich" }
+  - { slug: lviv, name: "Lviv" }
+  - { slug: stockholm, name: "Stockholm" }
+bhavnagar:
+  - { slug: surat, name: "Surat" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: rajkot, name: "Rajkot" }
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: jamnagar, name: "Jamnagar" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: malegaon, name: "Malegaon" }
+bhilai:
+  - { slug: raipur, name: "Raipur" }
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: sagar, name: "Sagar" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: visakhapatnam, name: "Visakhapatnam" }
+  - { slug: nizamabad, name: "Nizamabad" }
+bhiwandi:
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: thane, name: "Thane" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: pune, name: "Pune" }
+  - { slug: satara, name: "Satara" }
+bhopal:
+  - { slug: sagar, name: "Sagar" }
+  - { slug: indore, name: "Indore" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: kota, name: "Kota" }
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: jalgaon, name: "Jalgaon" }
+  - { slug: gwalior, name: "Gwalior" }
+bhubaneswar:
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: visakhapatnam, name: "Visakhapatnam" }
+birmingham:
+  - { slug: leicester, name: "Leicester" }
+  - { slug: manchester, name: "Manchester" }
+  - { slug: london, name: "London" }
+  - { slug: dublin, name: "Dublin" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: paris, name: "Paris" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: zurich, name: "Zurich" }
+brisbane:
+  - { slug: sydney, name: "Sydney" }
+  - { slug: canberra, name: "Canberra" }
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: auckland, name: "Auckland" }
+  - { slug: wellington, name: "Wellington" }
+  - { slug: perth, name: "Perth" }
+  - { slug: guwahati, name: "Guwahati" }
+canberra:
+  - { slug: sydney, name: "Sydney" }
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: auckland, name: "Auckland" }
+  - { slug: wellington, name: "Wellington" }
+  - { slug: perth, name: "Perth" }
+  - { slug: puducherry, name: "Puducherry" }
+chandigarh:
+  - { slug: mohali, name: "Mohali" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: ludhiana, name: "Ludhiana" }
+  - { slug: karnal, name: "Karnal" }
+  - { slug: jalandhar, name: "Jalandhar" }
+  - { slug: sonipat, name: "Sonipat" }
+chennai:
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: puducherry, name: "Puducherry" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: kadapa, name: "Kadapa" }
+  - { slug: salem, name: "Salem" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: trichy, name: "Trichy" }
+  - { slug: anantapur, name: "Anantapur" }
+chicago:
+  - { slug: toronto, name: "Toronto" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: edison, name: "Edison" }
+  - { slug: new-york, name: "New York" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: houston, name: "Houston" }
+  - { slug: mexico-city, name: "Mexico City" }
+coimbatore:
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: kozhikode, name: "Kozhikode" }
+  - { slug: kochi, name: "Kochi" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: salem, name: "Salem" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: trichy, name: "Trichy" }
+  - { slug: bengaluru, name: "Bengaluru" }
+copenhagen:
+  - { slug: berlin, name: "Berlin" }
+  - { slug: oslo, name: "Oslo" }
+  - { slug: stockholm, name: "Stockholm" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: helsinki, name: "Helsinki" }
+cuttack:
+  - { slug: bhubaneswar, name: "Bhubaneswar" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: visakhapatnam, name: "Visakhapatnam" }
+dallas:
+  - { slug: houston, name: "Houston" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: guadalajara, name: "Guadalajara" }
+  - { slug: mexico-city, name: "Mexico City" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: los-angeles, name: "Los Angeles" }
+davangere:
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: anantapur, name: "Anantapur" }
+  - { slug: mangaluru, name: "Mangaluru" }
+  - { slug: belagavi, name: "Belagavi" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: goa, name: "Goa" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: kurnool, name: "Kurnool" }
+delhi:
+  - { slug: noida, name: "Noida" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: karnal, name: "Karnal" }
+dhanbad:
+  - { slug: asansol, name: "Asansol" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: patna, name: "Patna" }
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: varanasi, name: "Varanasi" }
+dublin:
+  - { slug: manchester, name: "Manchester" }
+  - { slug: birmingham, name: "Birmingham" }
+  - { slug: leicester, name: "Leicester" }
+  - { slug: london, name: "London" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: paris, name: "Paris" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: copenhagen, name: "Copenhagen" }
+edison:
+  - { slug: new-york, name: "New York" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: houston, name: "Houston" }
+  - { slug: mexico-city, name: "Mexico City" }
+faridabad:
+  - { slug: noida, name: "Noida" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: karnal, name: "Karnal" }
+frankfurt:
+  - { slug: zurich, name: "Zurich" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: paris, name: "Paris" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: london, name: "London" }
+  - { slug: copenhagen, name: "Copenhagen" }
+gandhinagar:
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: bhavnagar, name: "Bhavnagar" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: rajkot, name: "Rajkot" }
+  - { slug: surat, name: "Surat" }
+  - { slug: jamnagar, name: "Jamnagar" }
+  - { slug: indore, name: "Indore" }
+ghaziabad:
+  - { slug: noida, name: "Noida" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: karnal, name: "Karnal" }
+goa:
+  - { slug: belagavi, name: "Belagavi" }
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: kolhapur, name: "Kolhapur" }
+  - { slug: sangli, name: "Sangli" }
+  - { slug: satara, name: "Satara" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: mangaluru, name: "Mangaluru" }
+  - { slug: solapur, name: "Solapur" }
+greater-noida:
+  - { slug: noida, name: "Noida" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: moradabad, name: "Moradabad" }
+guadalajara:
+  - { slug: mexico-city, name: "Mexico City" }
+  - { slug: houston, name: "Houston" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: los-angeles, name: "Los Angeles" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: san-francisco, name: "San Francisco Bay Area" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: washington-dc, name: "Washington DC" }
+guntur:
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: rajahmundry, name: "Rajahmundry" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: kakinada, name: "Kakinada" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: kadapa, name: "Kadapa" }
+gurugram:
+  - { slug: delhi, name: "Delhi" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: noida, name: "Noida" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: karnal, name: "Karnal" }
+guwahati:
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: patna, name: "Patna" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: cuttack, name: "Cuttack" }
+gwalior:
+  - { slug: agra, name: "Agra" }
+  - { slug: kanpur, name: "Kanpur" }
+  - { slug: jaipur, name: "Jaipur" }
+  - { slug: kota, name: "Kota" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: noida, name: "Noida" }
+  - { slug: sagar, name: "Sagar" }
+helsinki:
+  - { slug: stockholm, name: "Stockholm" }
+  - { slug: oslo, name: "Oslo" }
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: kyiv, name: "Kyiv" }
+  - { slug: lviv, name: "Lviv" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: amsterdam, name: "Amsterdam" }
+hisar:
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: karnal, name: "Karnal" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: noida, name: "Noida" }
+houston:
+  - { slug: dallas, name: "Dallas" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: mexico-city, name: "Mexico City" }
+  - { slug: guadalajara, name: "Guadalajara" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: los-angeles, name: "Los Angeles" }
+howrah:
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: bhubaneswar, name: "Bhubaneswar" }
+  - { slug: patna, name: "Patna" }
+hubli-dharwad:
+  - { slug: belagavi, name: "Belagavi" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: goa, name: "Goa" }
+  - { slug: sangli, name: "Sangli" }
+  - { slug: kolhapur, name: "Kolhapur" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: mangaluru, name: "Mangaluru" }
+  - { slug: anantapur, name: "Anantapur" }
+hyderabad:
+  - { slug: warangal, name: "Warangal" }
+  - { slug: nizamabad, name: "Nizamabad" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: latur, name: "Latur" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: solapur, name: "Solapur" }
+indore:
+  - { slug: bhopal, name: "Bhopal" }
+  - { slug: jalgaon, name: "Jalgaon" }
+  - { slug: kota, name: "Kota" }
+  - { slug: malegaon, name: "Malegaon" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: sagar, name: "Sagar" }
+jabalpur:
+  - { slug: sagar, name: "Sagar" }
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: bhilai, name: "Bhilai" }
+  - { slug: bhopal, name: "Bhopal" }
+  - { slug: raipur, name: "Raipur" }
+  - { slug: prayagraj, name: "Prayagraj" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: kanpur, name: "Kanpur" }
+jaipur:
+  - { slug: kota, name: "Kota" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: agra, name: "Agra" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: noida, name: "Noida" }
+  - { slug: greater-noida, name: "Greater Noida" }
+jalandhar:
+  - { slug: ludhiana, name: "Ludhiana" }
+  - { slug: amritsar, name: "Amritsar" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: karnal, name: "Karnal" }
+jalgaon:
+  - { slug: malegaon, name: "Malegaon" }
+  - { slug: aurangabad, name: "Aurangabad" }
+  - { slug: indore, name: "Indore" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: surat, name: "Surat" }
+  - { slug: vadodara, name: "Vadodara" }
+jamnagar:
+  - { slug: rajkot, name: "Rajkot" }
+  - { slug: bhavnagar, name: "Bhavnagar" }
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: surat, name: "Surat" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+jamshedpur:
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: bhubaneswar, name: "Bhubaneswar" }
+  - { slug: patna, name: "Patna" }
+jodhpur:
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: jaipur, name: "Jaipur" }
+  - { slug: kota, name: "Kota" }
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: hisar, name: "Hisar" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: rohtak, name: "Rohtak" }
+kadapa:
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: anantapur, name: "Anantapur" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: chennai, name: "Chennai" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: vijayawada, name: "Vijayawada" }
+kakinada:
+  - { slug: rajahmundry, name: "Rajahmundry" }
+  - { slug: visakhapatnam, name: "Visakhapatnam" }
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: kadapa, name: "Kadapa" }
+kalyan-dombivli:
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: thane, name: "Thane" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: pune, name: "Pune" }
+  - { slug: satara, name: "Satara" }
+kanpur:
+  - { slug: lucknow, name: "Lucknow" }
+  - { slug: prayagraj, name: "Prayagraj" }
+  - { slug: gwalior, name: "Gwalior" }
+  - { slug: agra, name: "Agra" }
+  - { slug: varanasi, name: "Varanasi" }
+  - { slug: moradabad, name: "Moradabad" }
+  - { slug: sagar, name: "Sagar" }
+  - { slug: greater-noida, name: "Greater Noida" }
+karnal:
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: delhi, name: "Delhi" }
+kochi:
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: kozhikode, name: "Kozhikode" }
+  - { slug: thiruvananthapuram, name: "Thiruvananthapuram" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: salem, name: "Salem" }
+  - { slug: trichy, name: "Trichy" }
+kolhapur:
+  - { slug: sangli, name: "Sangli" }
+  - { slug: belagavi, name: "Belagavi" }
+  - { slug: satara, name: "Satara" }
+  - { slug: goa, name: "Goa" }
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: pune, name: "Pune" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+kolkata:
+  - { slug: howrah, name: "Howrah" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: bhubaneswar, name: "Bhubaneswar" }
+  - { slug: patna, name: "Patna" }
+kota:
+  - { slug: jaipur, name: "Jaipur" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: gwalior, name: "Gwalior" }
+  - { slug: bhopal, name: "Bhopal" }
+  - { slug: indore, name: "Indore" }
+  - { slug: agra, name: "Agra" }
+  - { slug: jodhpur, name: "Jodhpur" }
+  - { slug: sagar, name: "Sagar" }
+kozhikode:
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: kochi, name: "Kochi" }
+  - { slug: mangaluru, name: "Mangaluru" }
+  - { slug: salem, name: "Salem" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: madurai, name: "Madurai" }
+kurnool:
+  - { slug: anantapur, name: "Anantapur" }
+  - { slug: kadapa, name: "Kadapa" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: vijayawada, name: "Vijayawada" }
+kyiv:
+  - { slug: lviv, name: "Lviv" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: helsinki, name: "Helsinki" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: stockholm, name: "Stockholm" }
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: frankfurt, name: "Frankfurt" }
+latur:
+  - { slug: solapur, name: "Solapur" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: nizamabad, name: "Nizamabad" }
+  - { slug: aurangabad, name: "Aurangabad" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: sangli, name: "Sangli" }
+  - { slug: satara, name: "Satara" }
+  - { slug: pune, name: "Pune" }
+leicester:
+  - { slug: birmingham, name: "Birmingham" }
+  - { slug: manchester, name: "Manchester" }
+  - { slug: london, name: "London" }
+  - { slug: dublin, name: "Dublin" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: paris, name: "Paris" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: zurich, name: "Zurich" }
+london:
+  - { slug: leicester, name: "Leicester" }
+  - { slug: birmingham, name: "Birmingham" }
+  - { slug: manchester, name: "Manchester" }
+  - { slug: paris, name: "Paris" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: dublin, name: "Dublin" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: zurich, name: "Zurich" }
+los-angeles:
+  - { slug: san-francisco, name: "San Francisco Bay Area" }
+  - { slug: seattle, name: "Seattle" }
+  - { slug: vancouver, name: "Vancouver" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: guadalajara, name: "Guadalajara" }
+  - { slug: houston, name: "Houston" }
+  - { slug: mexico-city, name: "Mexico City" }
+  - { slug: chicago, name: "Chicago" }
+lucknow:
+  - { slug: kanpur, name: "Kanpur" }
+  - { slug: prayagraj, name: "Prayagraj" }
+  - { slug: varanasi, name: "Varanasi" }
+  - { slug: gwalior, name: "Gwalior" }
+  - { slug: agra, name: "Agra" }
+  - { slug: moradabad, name: "Moradabad" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: noida, name: "Noida" }
+ludhiana:
+  - { slug: jalandhar, name: "Jalandhar" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: amritsar, name: "Amritsar" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: karnal, name: "Karnal" }
+lviv:
+  - { slug: kyiv, name: "Kyiv" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: stockholm, name: "Stockholm" }
+  - { slug: helsinki, name: "Helsinki" }
+madurai:
+  - { slug: trichy, name: "Trichy" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: salem, name: "Salem" }
+  - { slug: thiruvananthapuram, name: "Thiruvananthapuram" }
+  - { slug: kochi, name: "Kochi" }
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: puducherry, name: "Puducherry" }
+  - { slug: kozhikode, name: "Kozhikode" }
+malegaon:
+  - { slug: nashik, name: "Nashik" }
+  - { slug: aurangabad, name: "Aurangabad" }
+  - { slug: jalgaon, name: "Jalgaon" }
+  - { slug: surat, name: "Surat" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: thane, name: "Thane" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+manchester:
+  - { slug: birmingham, name: "Birmingham" }
+  - { slug: leicester, name: "Leicester" }
+  - { slug: london, name: "London" }
+  - { slug: dublin, name: "Dublin" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: paris, name: "Paris" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: copenhagen, name: "Copenhagen" }
+mangaluru:
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: kozhikode, name: "Kozhikode" }
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: goa, name: "Goa" }
+  - { slug: coimbatore, name: "Coimbatore" }
+melbourne:
+  - { slug: canberra, name: "Canberra" }
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: sydney, name: "Sydney" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: wellington, name: "Wellington" }
+  - { slug: auckland, name: "Auckland" }
+  - { slug: perth, name: "Perth" }
+  - { slug: thiruvananthapuram, name: "Thiruvananthapuram" }
+mexico-city:
+  - { slug: guadalajara, name: "Guadalajara" }
+  - { slug: houston, name: "Houston" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: los-angeles, name: "Los Angeles" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: san-francisco, name: "San Francisco Bay Area" }
+mira-bhayandar:
+  - { slug: thane, name: "Thane" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: pune, name: "Pune" }
+  - { slug: surat, name: "Surat" }
+mohali:
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: ludhiana, name: "Ludhiana" }
+  - { slug: karnal, name: "Karnal" }
+  - { slug: jalandhar, name: "Jalandhar" }
+  - { slug: sonipat, name: "Sonipat" }
+moradabad:
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: noida, name: "Noida" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: karnal, name: "Karnal" }
+mumbai:
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: thane, name: "Thane" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: pune, name: "Pune" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: satara, name: "Satara" }
+mysuru:
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: kozhikode, name: "Kozhikode" }
+  - { slug: salem, name: "Salem" }
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: mangaluru, name: "Mangaluru" }
+  - { slug: davangere, name: "Davangere" }
+  - { slug: kochi, name: "Kochi" }
+nagpur:
+  - { slug: amravati, name: "Amravati" }
+  - { slug: bhilai, name: "Bhilai" }
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: raipur, name: "Raipur" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: bhopal, name: "Bhopal" }
+  - { slug: nizamabad, name: "Nizamabad" }
+  - { slug: sagar, name: "Sagar" }
+nanded:
+  - { slug: nizamabad, name: "Nizamabad" }
+  - { slug: latur, name: "Latur" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: aurangabad, name: "Aurangabad" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: jalgaon, name: "Jalgaon" }
+nashik:
+  - { slug: malegaon, name: "Malegaon" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: thane, name: "Thane" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: aurangabad, name: "Aurangabad" }
+navi-mumbai:
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: thane, name: "Thane" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: pune, name: "Pune" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: satara, name: "Satara" }
+nellore:
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: kadapa, name: "Kadapa" }
+  - { slug: chennai, name: "Chennai" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: anantapur, name: "Anantapur" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: puducherry, name: "Puducherry" }
+new-york:
+  - { slug: edison, name: "Edison" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: houston, name: "Houston" }
+  - { slug: mexico-city, name: "Mexico City" }
+nizamabad:
+  - { slug: nanded, name: "Nanded" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: latur, name: "Latur" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: kurnool, name: "Kurnool" }
+noida:
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: karnal, name: "Karnal" }
+oslo:
+  - { slug: stockholm, name: "Stockholm" }
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: helsinki, name: "Helsinki" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: manchester, name: "Manchester" }
+  - { slug: leicester, name: "Leicester" }
+  - { slug: frankfurt, name: "Frankfurt" }
+panchkula:
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: ambala, name: "Ambala" }
+  - { slug: yamunanagar, name: "Yamunanagar" }
+  - { slug: ludhiana, name: "Ludhiana" }
+  - { slug: karnal, name: "Karnal" }
+  - { slug: jalandhar, name: "Jalandhar" }
+  - { slug: sonipat, name: "Sonipat" }
+paris:
+  - { slug: london, name: "London" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: leicester, name: "Leicester" }
+  - { slug: zurich, name: "Zurich" }
+  - { slug: birmingham, name: "Birmingham" }
+  - { slug: manchester, name: "Manchester" }
+  - { slug: dublin, name: "Dublin" }
+patna:
+  - { slug: varanasi, name: "Varanasi" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: prayagraj, name: "Prayagraj" }
+  - { slug: lucknow, name: "Lucknow" }
+  - { slug: howrah, name: "Howrah" }
+perth:
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: canberra, name: "Canberra" }
+  - { slug: sydney, name: "Sydney" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: wellington, name: "Wellington" }
+  - { slug: auckland, name: "Auckland" }
+  - { slug: thiruvananthapuram, name: "Thiruvananthapuram" }
+prayagraj:
+  - { slug: varanasi, name: "Varanasi" }
+  - { slug: lucknow, name: "Lucknow" }
+  - { slug: kanpur, name: "Kanpur" }
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: patna, name: "Patna" }
+  - { slug: sagar, name: "Sagar" }
+  - { slug: gwalior, name: "Gwalior" }
+  - { slug: ranchi, name: "Ranchi" }
+puducherry:
+  - { slug: chennai, name: "Chennai" }
+  - { slug: trichy, name: "Trichy" }
+  - { slug: salem, name: "Salem" }
+  - { slug: tirupati, name: "Tirupati" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: kadapa, name: "Kadapa" }
+pune:
+  - { slug: satara, name: "Satara" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: thane, name: "Thane" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: nashik, name: "Nashik" }
+raipur:
+  - { slug: bhilai, name: "Bhilai" }
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: amravati, name: "Amravati" }
+  - { slug: sagar, name: "Sagar" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: visakhapatnam, name: "Visakhapatnam" }
+  - { slug: ranchi, name: "Ranchi" }
+rajahmundry:
+  - { slug: kakinada, name: "Kakinada" }
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: visakhapatnam, name: "Visakhapatnam" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: kurnool, name: "Kurnool" }
+rajkot:
+  - { slug: jamnagar, name: "Jamnagar" }
+  - { slug: bhavnagar, name: "Bhavnagar" }
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: surat, name: "Surat" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+ranchi:
+  - { slug: jamshedpur, name: "Jamshedpur" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: asansol, name: "Asansol" }
+  - { slug: patna, name: "Patna" }
+  - { slug: howrah, name: "Howrah" }
+  - { slug: varanasi, name: "Varanasi" }
+  - { slug: kolkata, name: "Kolkata" }
+  - { slug: cuttack, name: "Cuttack" }
+rohtak:
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: noida, name: "Noida" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: hisar, name: "Hisar" }
+  - { slug: karnal, name: "Karnal" }
+sagar:
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: bhopal, name: "Bhopal" }
+  - { slug: gwalior, name: "Gwalior" }
+  - { slug: nagpur, name: "Nagpur" }
+  - { slug: indore, name: "Indore" }
+  - { slug: kota, name: "Kota" }
+  - { slug: kanpur, name: "Kanpur" }
+  - { slug: amravati, name: "Amravati" }
+salem:
+  - { slug: trichy, name: "Trichy" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: puducherry, name: "Puducherry" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: tirupati, name: "Tirupati" }
+salzburg:
+  - { slug: vienna, name: "Vienna" }
+  - { slug: zurich, name: "Zurich" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: paris, name: "Paris" }
+  - { slug: lviv, name: "Lviv" }
+  - { slug: copenhagen, name: "Copenhagen" }
+san-francisco:
+  - { slug: los-angeles, name: "Los Angeles" }
+  - { slug: seattle, name: "Seattle" }
+  - { slug: vancouver, name: "Vancouver" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: houston, name: "Houston" }
+  - { slug: guadalajara, name: "Guadalajara" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: mexico-city, name: "Mexico City" }
+sangli:
+  - { slug: kolhapur, name: "Kolhapur" }
+  - { slug: satara, name: "Satara" }
+  - { slug: belagavi, name: "Belagavi" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: goa, name: "Goa" }
+  - { slug: hubli-dharwad, name: "Hubli-Dharwad" }
+  - { slug: pune, name: "Pune" }
+  - { slug: latur, name: "Latur" }
+satara:
+  - { slug: pune, name: "Pune" }
+  - { slug: sangli, name: "Sangli" }
+  - { slug: kolhapur, name: "Kolhapur" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: solapur, name: "Solapur" }
+  - { slug: thane, name: "Thane" }
+seattle:
+  - { slug: vancouver, name: "Vancouver" }
+  - { slug: san-francisco, name: "San Francisco Bay Area" }
+  - { slug: los-angeles, name: "Los Angeles" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: houston, name: "Houston" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: guadalajara, name: "Guadalajara" }
+solapur:
+  - { slug: latur, name: "Latur" }
+  - { slug: sangli, name: "Sangli" }
+  - { slug: satara, name: "Satara" }
+  - { slug: kolhapur, name: "Kolhapur" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: pune, name: "Pune" }
+  - { slug: belagavi, name: "Belagavi" }
+  - { slug: aurangabad, name: "Aurangabad" }
+sonipat:
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: delhi, name: "Delhi" }
+  - { slug: ghaziabad, name: "Ghaziabad" }
+  - { slug: gurugram, name: "Gurugram" }
+  - { slug: noida, name: "Noida" }
+  - { slug: faridabad, name: "Faridabad" }
+  - { slug: greater-noida, name: "Greater Noida" }
+  - { slug: karnal, name: "Karnal" }
+stockholm:
+  - { slug: helsinki, name: "Helsinki" }
+  - { slug: oslo, name: "Oslo" }
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: lviv, name: "Lviv" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: vienna, name: "Vienna" }
+surat:
+  - { slug: bhavnagar, name: "Bhavnagar" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: malegaon, name: "Malegaon" }
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+sydney:
+  - { slug: canberra, name: "Canberra" }
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: auckland, name: "Auckland" }
+  - { slug: wellington, name: "Wellington" }
+  - { slug: perth, name: "Perth" }
+  - { slug: puducherry, name: "Puducherry" }
+thane:
+  - { slug: bhiwandi, name: "Bhiwandi" }
+  - { slug: mira-bhayandar, name: "Mira-Bhayandar" }
+  - { slug: kalyan-dombivli, name: "Kalyan-Dombivli" }
+  - { slug: mumbai, name: "Mumbai" }
+  - { slug: navi-mumbai, name: "Navi Mumbai" }
+  - { slug: pune, name: "Pune" }
+  - { slug: nashik, name: "Nashik" }
+  - { slug: satara, name: "Satara" }
+thiruvananthapuram:
+  - { slug: kochi, name: "Kochi" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: trichy, name: "Trichy" }
+  - { slug: kozhikode, name: "Kozhikode" }
+  - { slug: salem, name: "Salem" }
+  - { slug: mysuru, name: "Mysuru" }
+thrissur:
+  - { slug: kochi, name: "Kochi" }
+  - { slug: kozhikode, name: "Kozhikode" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: thiruvananthapuram, name: "Thiruvananthapuram" }
+  - { slug: salem, name: "Salem" }
+  - { slug: trichy, name: "Trichy" }
+tirupati:
+  - { slug: nellore, name: "Nellore" }
+  - { slug: chennai, name: "Chennai" }
+  - { slug: kadapa, name: "Kadapa" }
+  - { slug: puducherry, name: "Puducherry" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: anantapur, name: "Anantapur" }
+  - { slug: salem, name: "Salem" }
+  - { slug: kurnool, name: "Kurnool" }
+toronto:
+  - { slug: edison, name: "Edison" }
+  - { slug: new-york, name: "New York" }
+  - { slug: washington-dc, name: "Washington DC" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: houston, name: "Houston" }
+  - { slug: mexico-city, name: "Mexico City" }
+trichy:
+  - { slug: salem, name: "Salem" }
+  - { slug: madurai, name: "Madurai" }
+  - { slug: puducherry, name: "Puducherry" }
+  - { slug: coimbatore, name: "Coimbatore" }
+  - { slug: bengaluru, name: "Bengaluru" }
+  - { slug: thrissur, name: "Thrissur" }
+  - { slug: mysuru, name: "Mysuru" }
+  - { slug: kochi, name: "Kochi" }
+udaipur:
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: jodhpur, name: "Jodhpur" }
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: kota, name: "Kota" }
+  - { slug: vadodara, name: "Vadodara" }
+  - { slug: indore, name: "Indore" }
+  - { slug: jaipur, name: "Jaipur" }
+  - { slug: bhavnagar, name: "Bhavnagar" }
+vadodara:
+  - { slug: ahmedabad, name: "Ahmedabad" }
+  - { slug: gandhinagar, name: "Gandhinagar" }
+  - { slug: bhavnagar, name: "Bhavnagar" }
+  - { slug: surat, name: "Surat" }
+  - { slug: malegaon, name: "Malegaon" }
+  - { slug: rajkot, name: "Rajkot" }
+  - { slug: udaipur, name: "Udaipur" }
+  - { slug: nashik, name: "Nashik" }
+vancouver:
+  - { slug: seattle, name: "Seattle" }
+  - { slug: san-francisco, name: "San Francisco Bay Area" }
+  - { slug: los-angeles, name: "Los Angeles" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: houston, name: "Houston" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: atlanta, name: "Atlanta" }
+varanasi:
+  - { slug: prayagraj, name: "Prayagraj" }
+  - { slug: patna, name: "Patna" }
+  - { slug: lucknow, name: "Lucknow" }
+  - { slug: kanpur, name: "Kanpur" }
+  - { slug: ranchi, name: "Ranchi" }
+  - { slug: jabalpur, name: "Jabalpur" }
+  - { slug: dhanbad, name: "Dhanbad" }
+  - { slug: jamshedpur, name: "Jamshedpur" }
+vienna:
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: lviv, name: "Lviv" }
+  - { slug: zurich, name: "Zurich" }
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: copenhagen, name: "Copenhagen" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: paris, name: "Paris" }
+vijayawada:
+  - { slug: guntur, name: "Guntur" }
+  - { slug: rajahmundry, name: "Rajahmundry" }
+  - { slug: kakinada, name: "Kakinada" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: nellore, name: "Nellore" }
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: kadapa, name: "Kadapa" }
+visakhapatnam:
+  - { slug: kakinada, name: "Kakinada" }
+  - { slug: rajahmundry, name: "Rajahmundry" }
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: warangal, name: "Warangal" }
+  - { slug: bhubaneswar, name: "Bhubaneswar" }
+  - { slug: cuttack, name: "Cuttack" }
+  - { slug: raipur, name: "Raipur" }
+warangal:
+  - { slug: hyderabad, name: "Hyderabad" }
+  - { slug: nizamabad, name: "Nizamabad" }
+  - { slug: vijayawada, name: "Vijayawada" }
+  - { slug: guntur, name: "Guntur" }
+  - { slug: rajahmundry, name: "Rajahmundry" }
+  - { slug: nanded, name: "Nanded" }
+  - { slug: kurnool, name: "Kurnool" }
+  - { slug: kakinada, name: "Kakinada" }
+washington-dc:
+  - { slug: edison, name: "Edison" }
+  - { slug: new-york, name: "New York" }
+  - { slug: toronto, name: "Toronto" }
+  - { slug: atlanta, name: "Atlanta" }
+  - { slug: chicago, name: "Chicago" }
+  - { slug: dallas, name: "Dallas" }
+  - { slug: houston, name: "Houston" }
+  - { slug: mexico-city, name: "Mexico City" }
+wellington:
+  - { slug: auckland, name: "Auckland" }
+  - { slug: sydney, name: "Sydney" }
+  - { slug: canberra, name: "Canberra" }
+  - { slug: brisbane, name: "Brisbane" }
+  - { slug: melbourne, name: "Melbourne" }
+  - { slug: adelaide, name: "Adelaide" }
+  - { slug: perth, name: "Perth" }
+  - { slug: los-angeles, name: "Los Angeles" }
+yamunanagar:
+  - { slug: ambala, name: "Ambala" }
+  - { slug: karnal, name: "Karnal" }
+  - { slug: panchkula, name: "Panchkula" }
+  - { slug: chandigarh, name: "Chandigarh" }
+  - { slug: mohali, name: "Mohali" }
+  - { slug: sonipat, name: "Sonipat" }
+  - { slug: rohtak, name: "Rohtak" }
+  - { slug: ludhiana, name: "Ludhiana" }
+zurich:
+  - { slug: frankfurt, name: "Frankfurt" }
+  - { slug: salzburg, name: "Salzburg" }
+  - { slug: paris, name: "Paris" }
+  - { slug: vienna, name: "Vienna" }
+  - { slug: amsterdam, name: "Amsterdam" }
+  - { slug: berlin, name: "Berlin" }
+  - { slug: london, name: "London" }
+  - { slug: leicester, name: "Leicester" }
