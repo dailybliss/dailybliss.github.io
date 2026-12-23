@@ -441,6 +441,23 @@
     gap: 20px;
     flex-wrap: wrap;
   }
+  .page:has(.cross-card:last-child) { padding-bottom: 24px; }
+  .page .cross-card:last-child { margin-bottom: 0; }
+  /* SereneRise promo card: app-hero look (icon + more prominent background) */
+  .cross-card:has(a[href*="/apps/serenerise/"]) {
+    background: linear-gradient(135deg, rgba(255, 252, 246, 0.92), rgba(247, 239, 226, 0.82));
+    border-color: rgba(176, 120, 32, 0.42);
+    box-shadow: 0 6px 22px rgba(120, 86, 20, 0.10);
+  }
+  .cross-card:has(a[href*="/apps/serenerise/"])::before {
+    content: "";
+    flex-shrink: 0;
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+    border: 1px solid rgba(232, 184, 75, 0.35);
+    background: url("{{ '/assets/serenerise.jpg' | relative_url }}") center / cover no-repeat;
+  }
   .cross-card-text { flex: 1; min-width: 220px; }
   .cross-card-text strong {
     font-family: 'Cormorant Garamond', serif;
@@ -529,7 +546,7 @@
     {%- if page.url contains "/brahma-muhurta/" -%}{%- unless page.url contains "/blog/" or page.url contains "/tools/" -%}
     {%- comment -%} City-page enrichment: unique geo facts (from the page's own LAT/LON) + internal-link mesh via site.pages. No data file; no per-page edits. {%- endcomment -%}
     {%- assign _city = page.title | remove: "Brahma Muhurta Time in " | split: " (" | first | strip -%}
-    <section style="max-width:720px;margin:30px auto 0;padding:0 24px;">
+    <section style="max-width:720px;margin:4px auto 0;padding:0 24px;">
       {%- if content contains "LAT=" -%}
       {%- assign _lat = content | split: "LAT=" | last | split: "," | first | strip -%}
       {%- assign _lon = content | split: "LON=" | last | split: "," | first | strip -%}
