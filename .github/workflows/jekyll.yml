@@ -4,7 +4,7 @@ on:
   push:
     branches: ["main"]
   schedule:
-    - cron: '30 22 * * *'   # 22:30 UTC = 04:00 IST — daily refresh of today/tomorrow times
+    - cron: '50 18 * * *'   # 18:50 UTC = 00:20 IST — just after IST midnight so static today/tomorrow match the calendar day all day (GitHub Actions cron is UTC-only; minute 50 avoids top-of-hour delays)
   workflow_dispatch:
 
 permissions:
