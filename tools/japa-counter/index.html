@@ -1,0 +1,1185 @@
+---
+layout: default
+title: "Japa Counter — Free Online Mantra & Naam Japa Counter"
+description: "A free online japa counter — tap or press space to count your mantra or naam japa, track rounds of 108, with sound and vibration. A mantra counter online, no sign-up."
+last_modified_at: 2026-12-25
+permalink: /tools/japa-counter/
+redirect_from:
+  - /tools/mantra-counter/
+  - /blog/japa-counter/
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Japa Counter",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Web browser",
+  "description": "A free online japa counter and mantra counter. Tap or press the spacebar to count your mantra or naam japa, track rounds of 108, with sound and vibration. Works in any browser, no sign-up.",
+  "url": "https://dailybliss.app/tools/japa-counter/",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+  "publisher": { "@type": "Organization", "name": "DailyBliss", "url": "https://dailybliss.app/" }
+}
+</script>
+
+<article class="page content">
+  <div class="eyebrow">Free Online Tool</div>
+  <h1>Free Online Japa Counter</h1>
+  <p class="lede">
+    This free online japa counter keeps the count while you chant — tap the circle below, or press the
+    spacebar so you don't need to look at the screen. Use it as a <strong>naam japa counter</strong> for a
+    divine name, or as a <strong>mantra counter</strong> for any mantra; it tracks your rounds of 108 and
+    remembers today's count in this browser. A mantra counter online with sound, vibration and no sign-up.
+  </p>
+
+  <div class="mc-deity-area" id="mc-deity-area">
+    <div class="mc-deity-img-wrap" id="mc-deity-img-wrap" title="Tap to add a deity image">
+      <img id="mc-deity-img" src="" alt="Deity image" loading="lazy" decoding="async" style="display:none;">
+      <div class="mc-deity-placeholder" id="mc-deity-placeholder">
+        <span style="font-size:28px; opacity:0.4;">ॐ</span>
+        <span class="mc-deity-add-hint">Add image</span>
+      </div>
+    </div>
+    <div class="mc-deity-controls" id="mc-deity-controls" style="display:none;">
+      <button class="mc-deity-change" id="mc-deity-change" type="button">Change</button>
+      <button class="mc-deity-remove" id="mc-deity-remove" type="button">Remove</button>
+    </div>
+    <input type="file" id="mc-deity-input" accept="image/*" style="display:none;" aria-label="Upload deity image">
+  </div>
+
+  <div class="mc-tool" id="tool">
+    <button class="mc-sound-toggle" id="mc-sound-toggle" type="button" aria-label="Toggle sound" aria-pressed="true">
+      <svg class="mc-icon-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 9v6h4l5 5V4L8 9H4z"></path>
+        <path d="M16.5 8.5a5 5 0 0 1 0 7"></path>
+        <path d="M19 6a8.5 8.5 0 0 1 0 12"></path>
+      </svg>
+      <svg class="mc-icon-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+        <path d="M4 9v6h4l5 5V4L8 9H4z"></path>
+        <line x1="17" y1="9" x2="22" y2="14"></line>
+        <line x1="22" y1="9" x2="17" y2="14"></line>
+      </svg>
+    </button>
+    <button class="mc-vibrate-toggle" id="mc-vibrate-toggle" type="button" aria-label="Toggle vibration" aria-pressed="true">
+      <svg class="mc-vib-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 5H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"></path>
+        <path d="M16 5h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
+        <rect x="8" y="3" width="8" height="18" rx="1"></rect>
+      </svg>
+      <svg class="mc-vib-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+        <path d="M8 5H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"></path>
+        <path d="M16 5h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
+        <rect x="8" y="3" width="8" height="18" rx="1"></rect>
+        <line x1="2" y1="2" x2="22" y2="22" stroke="currentColor" stroke-width="1.8"></line>
+      </svg>
+    </button>
+    <div class="mc-ring-wrap" id="mc-tap" role="button" aria-label="Tap to count a mantra" tabindex="0">
+      <svg class="mc-ring" viewBox="0 0 220 220">
+        <circle class="mc-ring-bg" cx="110" cy="110" r="95"></circle>
+        <circle class="mc-ring-progress" id="mc-ring-progress" cx="110" cy="110" r="95"></circle>
+      </svg>
+      <div class="mc-ring-center">
+        <div class="mc-count" id="mc-count">0</div>
+        <div class="mc-of108">of 108</div>
+      </div>
+      <div class="mc-flash" id="mc-flash">Round complete ✦</div>
+    </div>
+    <p class="mc-tap-hint">Tap the circle, or press <kbd>Space</kbd></p>
+    <p class="mc-rounds" id="mc-rounds">0 rounds completed today</p>
+    <button class="btn btn-ghost mc-reset" id="mc-reset" type="button">Reset today's count</button>
+  </div>
+
+  <h2>How to use this japa counter</h2>
+  <p>
+    Each tap or spacebar press counts one repetition of your mantra or naam japa. The ring fills as you
+    approach 108 — the traditional length of one round of japa — and a full circuit marks the round complete,
+    after which the count resets and a new round begins. Your rounds completed today are tracked below the
+    counter. Press the spacebar to count with your eyes closed, turn on vibration for a gentle pulse per
+    count, or add a deity image above the counter to keep your focus.
+  </p>
+  <p>
+    Because this japa counter runs entirely in your browser, today's count stays here even if you refresh the
+    page — but it isn't saved beyond today, and it isn't synced anywhere. If you want a permanent record of
+    your practice across days, weeks and mantras, that's exactly what the MantraCounter app is for.
+  </p>
+
+  <div class="cross-card">
+    <div class="cross-card-text">
+      <strong>Want more from your practice?</strong>
+      <p>MantraCounter saves your daily streak, tracks multiple mantras separately, sets daily and lifetime goals, and keeps your full history — private and offline, on your phone.</p>
+    </div>
+    <a href="{{ '/apps/mantracounter/' | relative_url }}" class="btn">Get MantraCounter →</a>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 1200 560" width="100%" role="img" aria-label="Four kinds of japa counter drawn realistically: a 108-bead japa mala, a metal hand tally clicker counter, an online counter in a browser window, and a japa counter app on a phone" style="border-radius:16px; display:block;">
+      <defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#241b46"/><stop offset="0.5" stop-color="#2e2668"/><stop offset="1" stop-color="#3a2456"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.2" r="0.9">
+ <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="bead" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#ffd98a"/><stop offset="0.5" stop-color="#e0932f"/><stop offset="1" stop-color="#a65a16"/>
+</linearGradient>
+<linearGradient id="guru" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#ffb199"/><stop offset="0.5" stop-color="#d9452f"/><stop offset="1" stop-color="#8f2417"/>
+</linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#f4f7fb"/><stop offset="0.45" stop-color="#c3cedd"/><stop offset="0.55" stop-color="#aab7c9"/><stop offset="1" stop-color="#e3e9f1"/>
+</linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#10324a"/><stop offset="1" stop-color="#1b5e73"/>
+</linearGradient>
+<linearGradient id="phone" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#3a2d6b"/><stop offset="1" stop-color="#5a3f8f"/>
+</linearGradient>
+<linearGradient id="pscreen" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#2a1b4a"/><stop offset="1" stop-color="#6d3f8a"/>
+</linearGradient>
+<linearGradient id="redbtn" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#ff7a6b"/><stop offset="1" stop-color="#c62f22"/>
+</linearGradient>
+</defs>
+      <rect width="1200" height="560" fill="url(#bg)"/><rect width="1200" height="560" fill="url(#glow)"/>
+      <text x="600.0" y="52" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="30" font-weight="600" letter-spacing="2" fill="#ffe3ad">FOUR WAYS TO COUNT YOUR JAPA</text>
+      <text x="600.0" y="80" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="14" letter-spacing="3" fill="#cbd2f0">EACH IS A JAPA COUNTER - PICK WHAT KEEPS YOU STEADY</text>
+      <rect x="40.0" y="110" width="265" height="380" rx="20" fill="rgba(224,147,47,0.12)" stroke="rgba(255,217,138,0.45)" stroke-width="1.5"/>
+      <rect x="325.0" y="110" width="265" height="380" rx="20" fill="rgba(120,170,220,0.12)" stroke="rgba(170,200,235,0.45)" stroke-width="1.5"/>
+      <rect x="610.0" y="110" width="265" height="380" rx="20" fill="rgba(80,200,140,0.12)" stroke="rgba(150,230,190,0.45)" stroke-width="1.5"/>
+      <rect x="895.0" y="110" width="265" height="380" rx="20" fill="rgba(150,120,210,0.14)" stroke="rgba(200,175,240,0.5)" stroke-width="1.5"/>
+      <circle cx="172.5" cy="260" r="78" fill="none" stroke="#6b4a2a" stroke-opacity="0.5" stroke-width="2"/>
+      <circle cx="172.5" cy="182.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="169.5" cy="179.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="192.7" cy="184.7" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="189.7" cy="181.7" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="211.5" cy="192.5" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="208.5" cy="189.5" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="227.7" cy="204.8" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="224.7" cy="201.8" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="240.0" cy="221.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="237.0" cy="218.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="247.8" cy="239.8" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="244.8" cy="236.8" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="250.5" cy="260.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="247.5" cy="257.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="247.8" cy="280.2" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="244.8" cy="277.2" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="240.0" cy="299.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="237.0" cy="296.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="227.7" cy="315.2" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="224.7" cy="312.2" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="211.5" cy="327.5" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="208.5" cy="324.5" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="192.7" cy="335.3" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="189.7" cy="332.3" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="152.3" cy="335.3" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="149.3" cy="332.3" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="133.5" cy="327.5" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="130.5" cy="324.5" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="117.3" cy="315.2" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="114.3" cy="312.2" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="105.0" cy="299.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="102.0" cy="296.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="97.2" cy="280.2" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="94.2" cy="277.2" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="94.5" cy="260.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="91.5" cy="257.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="97.2" cy="239.8" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="94.2" cy="236.8" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="105.0" cy="221.0" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="102.0" cy="218.0" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="117.3" cy="204.8" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="114.3" cy="201.8" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="133.5" cy="192.5" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="130.5" cy="189.5" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="152.3" cy="184.7" r="10" fill="url(#bead)" stroke="#7a3f12" stroke-width="1"/>
+      <circle cx="149.3" cy="181.7" r="3" fill="#fff3d6" fill-opacity="0.8"/>
+      <circle cx="172.5" cy="338.0" r="16" fill="url(#guru)" stroke="#6e1a10" stroke-width="1.5"/>
+      <circle cx="168.5" cy="333.0" r="4.5" fill="#ffd9c9" fill-opacity="0.85"/>
+      <line x1="166.5" y1="353.0" x2="162.9" y2="380.0" stroke="#c62f22" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="170.5" y1="353.0" x2="169.3" y2="380.0" stroke="#c62f22" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="174.5" y1="353.0" x2="175.7" y2="380.0" stroke="#c62f22" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="178.5" y1="353.0" x2="182.1" y2="380.0" stroke="#c62f22" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="172.5" y="444" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="23" font-weight="600" fill="#fff6e5">Japa mala</text><text x="172.5" y="468" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" fill="#cbd2f0">108 beads</text>
+      <ellipse cx="457.5" cy="180.0" rx="24" ry="14" fill="url(#redbtn)" stroke="#8f1f16" stroke-width="1.5"/>
+      <rect x="439.5" y="180.0" width="36" height="16" fill="#c62f22"/>
+      <rect x="391.5" y="194.0" width="132" height="120" rx="18" fill="url(#metal)" stroke="#8793a6" stroke-width="2"/>
+      <rect x="405.5" y="220.0" width="104" height="52" rx="8" fill="#101826" stroke="#5b6b82" stroke-width="0"/>
+      <text x="457.5" y="258.0" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="#49e08a" letter-spacing="3">108</text>
+      <circle cx="407.5" cy="300.0" r="7" fill="#9aa6b8" stroke="#6f7a8c" stroke-width="1.5"/>
+      <circle cx="457.5" cy="340.0" r="20" fill="none" stroke="#c3cedd" stroke-width="6"/>
+      <text x="457.5" y="444" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="23" font-weight="600" fill="#fff6e5">Clicker counter</text><text x="457.5" y="468" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" fill="#cbd2f0">hand tally machine</text>
+      <rect x="640.0" y="176.0" width="205" height="150" rx="12" fill="#f3f6fb" stroke="#9fb0c6" stroke-width="2"/>
+      <rect x="640.0" y="176.0" width="205" height="30" rx="12" fill="#dfe7f1"/>
+      <rect x="640.0" y="194.0" width="205" height="12" fill="#dfe7f1"/>
+      <circle cx="656.0" cy="191.0" r="5" fill="#ff5f57"/>
+      <circle cx="672.0" cy="191.0" r="5" fill="#febc2e"/>
+      <circle cx="688.0" cy="191.0" r="5" fill="#28c840"/>
+      <rect x="704.0" y="184.0" width="125.0" height="14" rx="7" fill="#ffffff" stroke="#c3cfdd"/>
+      <circle cx="742.5" cy="272.0" r="34" fill="none" stroke="#2bb673" stroke-width="7" stroke-dasharray="3 6" stroke-linecap="round"/>
+      <text x="742.5" y="281.0" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="26" font-weight="700" fill="#17795a">27</text>
+      <rect x="698.5" y="312.0" width="88" height="20" rx="10" fill="#2bb673"/>
+      <text x="742.5" y="326.0" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="12" fill="#ffffff" letter-spacing="1">TAP</text>
+      <text x="742.5" y="444" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="23" font-weight="600" fill="#fff6e5">Online counter</text><text x="742.5" y="468" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" fill="#cbd2f0">counts in a browser</text>
+      <rect x="971.5" y="168.0" width="112" height="176" rx="22" fill="url(#phone)" stroke="#2a1e4a" stroke-width="3"/>
+      <rect x="979.5" y="180.0" width="96.0" height="152.0" rx="14" fill="url(#pscreen)"/>
+      <rect x="1011.5" y="174.0" width="32" height="7" rx="3.5" fill="#1a1230"/>
+      <circle cx="1027.5" cy="238.0" r="30" fill="none" stroke="#e0932f" stroke-width="6" stroke-dasharray="3 5" stroke-linecap="round"/>
+      <circle cx="1027.5" cy="238.0" r="30" fill="none" stroke="#ffd98a" stroke-width="6" stroke-dasharray="90 400" stroke-linecap="round" transform="rotate(-90 1027.5 238.0)"/>
+      <text x="1027.5" y="246.0" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="24" font-weight="700" fill="#ffe3ad">54</text>
+      <rect x="989.5" y="284.0" width="76" height="40" rx="12" fill="#ffb84d"/>
+      <text x="1027.5" y="309.0" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" font-weight="600" fill="#3a2410">COUNT</text>
+      <rect x="1011.5" y="330.0" width="32" height="4" rx="2" fill="#ffffff" fill-opacity="0.5"/>
+      <text x="1027.5" y="444" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="23" font-weight="600" fill="#fff6e5">App</text><text x="1027.5" y="468" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" fill="#cbd2f0">on your phone</text>
+      </svg>
+    <figcaption>
+      The four common kinds of japa counter — a mala, a hand tally clicker, an online counter, and a phone app.
+    </figcaption>
+  </figure>
+
+  <h2>Types of japa counter</h2>
+  <p>
+    Broadly, there are four kinds of mantra counter in common use. Each has its place, and many people mix
+    them depending on where they are and what they are chanting. We will compare specific tools and apps in
+    the next section; first, here is how each kind works.
+  </p>
+
+  <h3>1. The japa mala — the original counter</h3>
+  <p>
+    The japa mala counter is the traditional choice and still the favourite of most practitioners. You
+    hold the mala in your right hand, rest it on the middle finger, and move one bead with your thumb for
+    each repetition. When you reach the larger guru bead, one round of 108 is complete. In addition, a mala
+    asks for nothing electronic, keeps your eyes closed, and carries centuries of practice behind it. Its one limit
+    is counting rounds. The beads count to 108, but they cannot remember how many rounds you have chanted.
+    For that reason, many people pair a mala with a second counter for the rounds.
+  </p>
+
+  <h3>2. Hand clickers and japa counter machines</h3>
+  <p>
+    A hand tally clicker — sold widely as a "jaap counter machine" — is a small mechanical or digital
+    device with a button and a number display. You press it once per repetition, and the figure climbs.
+    This kind of counting machine for japa is cheap, pocket-sized, and needs no learning. A mechanical
+    japa counter machine clicks over a set of number wheels. By contrast, a battery-powered japa counting
+    machine shows a digital readout and often has a reset button. For anyone who finds beads fiddly, a clicker is the
+    simplest mantra counter there is, and it works equally well for walking japa.
+  </p>
+
+  <h3>3. Online japa counters</h3>
+  <p>
+    An online mantra counter runs in your web browser, so there is nothing to install — the counter at the
+    top of this page is exactly that. You open the page, tap once per repetition, and the mantra counter
+    online keeps your running total and your rounds. A good online japa mala counter also saves your progress
+    on the device and shows a 108-bead ring that fills as you chant. This suits a seeker at a desk, or anyone
+    who wants to try a digital counter before committing to an app. The one caveat is that a browser tab is
+    easy to close by accident, so look for a mantra counter online that auto-saves — as this one does.
+  </p>
+
+  <h3>4. Japa counter apps</h3>
+  <p>
+    A dedicated japa counter app is, for most modern practitioners, the most capable option. A digital
+    japa counter on your phone does far more than tally. It stores every mantra you chant, sets daily
+    targets and lifetime goals, tracks streaks, and shows your history over weeks and months. Because the
+    phone is always with you, a japa counter app turns any spare moment into practice. Many a japa mala
+    counter app also adds a vibration or a soft bell at the end of each round. That lets you chant with your
+    eyes closed. Perhaps you want one tool that works as a japa counting app, a round tracker, and a
+    progress journal. If so, an app is the natural choice. A well-made mantra japa counting app keeps all
+    of this private and on your device.
+  </p>
+
+  <h2>Japa counters compared: tools and apps</h2>
+  <p>
+    If you would rather pick a ready-made counter than build your own system, the table below can help. It
+    compares a handful of well-known options across the features that matter most. Those are whether each
+    is free, works offline, needs no sign-up, counts rounds of 108, keeps your history, and handles any
+    mantra or name. Tap a name to open it.
+  </p>
+
+  <style>
+  .jc-wrap{margin:18px 0;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--lavender);border-radius:12px;}
+  .jc-compare{width:100%;border-collapse:collapse;font-size:14px;background:#faf8fd;}
+  .jc-compare th,.jc-compare td{padding:10px 6px;border-top:1px solid var(--lavender);border-left:1px solid rgba(160,130,200,0.18);vertical-align:middle;text-align:center;}
+  .jc-compare th:first-child,.jc-compare td:first-child{border-left:0;text-align:left;}
+  .jc-compare td:nth-child(2){text-align:left;}
+  .jc-compare thead th{background:#e7e0f3;color:var(--ink);font-weight:600;border-top:0;}
+  .jc-compare .yes{color:#2e7d32;font-weight:700;}
+  .jc-compare .no{color:var(--subtle);}
+  .jc-compare .sub{display:block;font-size:12px;color:var(--subtle);}
+  .jc-compare tr.jc-feat td{background:#f6edda;}
+  @media (max-width:640px){
+    .jc-compare{min-width:660px;font-size:13px;}
+    .jc-compare th,.jc-compare td{padding:9px 8px;}
+    .jc-compare th:first-child,.jc-compare td:first-child{position:sticky;left:0;z-index:1;background:#f1ecf8;min-width:150px;box-shadow:2px 0 4px -2px rgba(42,31,74,0.18);}
+    .jc-compare thead th:first-child{z-index:2;background:#e7e0f3;}
+    .jc-compare tr.jc-feat td:first-child{background:#f1e4c9;}
+  }
+  </style>
+  <div class="jc-wrap">
+    <table class="jc-compare">
+      <thead>
+        <tr>
+          <th>Counter</th><th>Platform</th><th>Free</th><th>Offline</th><th>No&nbsp;sign-up</th><th>Rounds&nbsp;of&nbsp;108</th><th>History&nbsp;/ streaks</th><th>Any&nbsp;name&nbsp;/ mantra</th>
+        </tr>
+      </thead>
+      <tbody>
+      <tr class="jc-feat">
+        <td data-label="Counter"><a href="{{ '/apps/mantracounter/' | relative_url }}"><strong>DailyBliss MantraCounter</strong></a><span class="sub">app &amp; <a href="#tool">this free web counter</a></span></td>
+        <td data-label="Platform"><a href="https://play.google.com/store/apps/details?id=com.dailybliss.mantracounter" target="_blank" rel="noopener">Android</a>, <a href="https://apps.apple.com/us/app/mantra-counter-japa-tracker/id6783311196" target="_blank" rel="noopener">iPhone</a></td>
+        <td data-label="Free"><span class="yes">✓</span></td><td data-label="Offline"><span class="yes">✓</span></td><td data-label="No sign-up"><span class="yes">✓</span></td><td data-label="Rounds of 108"><span class="yes">✓</span></td><td data-label="History / streaks"><span class="yes">✓</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      <tr>
+        <td data-label="Counter"><a href="https://apps.apple.com/app/id1434423184" target="_blank" rel="nofollow noopener">Japa 108 &mdash; Counter &amp; Tracker</a></td>
+        <td data-label="Platform">iPhone</td>
+        <td data-label="Free"><span class="yes">✓</span></td><td data-label="Offline"><span class="yes">✓</span></td><td data-label="No sign-up"><span class="no">–</span></td><td data-label="Rounds of 108"><span class="yes">✓</span></td><td data-label="History / streaks"><span class="yes">✓</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      <tr>
+        <td data-label="Counter"><a href="https://apps.apple.com/app/id6753838681" target="_blank" rel="nofollow noopener">Naam Jap Counter</a></td>
+        <td data-label="Platform">iPhone</td>
+        <td data-label="Free"><span class="yes">✓</span></td><td data-label="Offline"><span class="yes">✓</span></td><td data-label="No sign-up"><span class="no">–</span></td><td data-label="Rounds of 108"><span class="yes">✓</span></td><td data-label="History / streaks"><span class="yes">✓</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      <tr>
+        <td data-label="Counter"><a href="https://play.google.com/store/apps/details?id=com.sumeru.labs" target="_blank" rel="nofollow noopener">Sumeru: Naam Jap Mala Counter</a></td>
+        <td data-label="Platform">Android</td>
+        <td data-label="Free"><span class="yes">✓</span></td><td data-label="Offline"><span class="yes">✓</span></td><td data-label="No sign-up"><span class="yes">✓</span></td><td data-label="Rounds of 108"><span class="yes">✓</span></td><td data-label="History / streaks"><span class="no">–</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      <tr>
+        <td data-label="Counter"><a href="https://play.google.com/store/apps/details?id=in.naamdhun.app" target="_blank" rel="nofollow noopener">Naamdhun</a><span class="sub">voice naam jap counter</span></td>
+        <td data-label="Platform">Android</td>
+        <td data-label="Free"><span class="yes">✓</span></td><td data-label="Offline"><span class="yes">✓</span></td><td data-label="No sign-up"><span class="yes">✓</span></td><td data-label="Rounds of 108"><span class="no">–</span></td><td data-label="History / streaks"><span class="no">–</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      <tr>
+        <td data-label="Counter">Online counters<span class="sub"><a href="https://www.naamjapa.com/online-japa-counter/" target="_blank" rel="nofollow noopener">NaamJapa</a>, <a href="https://japacounteronline.in/" target="_blank" rel="nofollow noopener">JapaCounterOnline</a></span></td>
+        <td data-label="Platform">Web browser</td>
+        <td data-label="Free"><span class="yes">✓</span></td><td data-label="Offline"><span class="no">–</span></td><td data-label="No sign-up"><span class="yes">✓</span></td><td data-label="Rounds of 108"><span class="yes">✓</span></td><td data-label="History / streaks"><span class="no">–</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      <tr>
+        <td data-label="Counter">Japa mala (beads)<span class="sub">the traditional counter</span></td>
+        <td data-label="Platform">Physical</td>
+        <td data-label="Free"><span class="no">–</span></td><td data-label="Offline"><span class="yes">✓</span></td><td data-label="No sign-up"><span class="yes">✓</span></td><td data-label="Rounds of 108"><span class="yes">✓</span></td><td data-label="History / streaks"><span class="no">–</span></td><td data-label="Any name / mantra"><span class="yes">✓</span></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:13px; color:var(--subtle);">
+    ✓ = feature confirmed on the store listing or the tool itself; – = not offered, or not stated. App
+    features change often, so check the current store page before you download. A japa mala is a one-time
+    purchase rather than free, but needs no battery and never loses your place mid-round.
+  </p>
+  <p>
+    The takeaway is simple. If you want tradition and touch, a mala is unbeatable. If you want a quick,
+    no-cost counter at your desk, the online japa counter above needs no setup. But a digital japa counter app is the most
+    complete. It brings everything into one place — counting, rounds of 108, reminders, and a lasting record
+    of your sadhana. Among the apps, DailyBliss MantraCounter is a free, no-sign-up option
+    that works offline on both Android and iPhone. That is why it leads the table. For a deeper, app-by-app
+    look at the dedicated options, see our guide to the
+    <a href="{{ '/blog/best-mantra-counter-apps/' | relative_url }}">10 best mantra counter apps</a>.
+  </p>
+
+  <h2>Search for a japa counter yourself</h2>
+  <p>
+    Prefer to browse the web or the app stores on your own? Each link below runs a live search for that
+    term on Google, Google Play, and the Apple App Store, so you can compare every option available today.
+  </p>
+
+  <p><strong>&ldquo;japa counter&rdquo;</strong></p>
+  <ul style="word-break:break-word; overflow-wrap:anywhere;">
+    <li>Google Search &mdash; <a href="https://www.google.com/search?q=japa+counter" target="_blank" rel="nofollow noopener">https://www.google.com/search?q=japa+counter</a></li>
+    <li>Google Play &mdash; <a href="https://play.google.com/store/search?q=japa+counter&amp;c=apps" target="_blank" rel="nofollow noopener">https://play.google.com/store/search?q=japa+counter&amp;c=apps</a></li>
+    <li>Apple App Store &mdash; <a href="https://apps.apple.com/us/search?term=japa+counter" target="_blank" rel="nofollow noopener">https://apps.apple.com/us/search?term=japa+counter</a></li>
+  </ul>
+
+  <p><strong>&ldquo;naam japa counter&rdquo;</strong></p>
+  <ul style="word-break:break-word; overflow-wrap:anywhere;">
+    <li>Google Search &mdash; <a href="https://www.google.com/search?q=naam+japa+counter" target="_blank" rel="nofollow noopener">https://www.google.com/search?q=naam+japa+counter</a></li>
+    <li>Google Play &mdash; <a href="https://play.google.com/store/search?q=naam+japa+counter&amp;c=apps" target="_blank" rel="nofollow noopener">https://play.google.com/store/search?q=naam+japa+counter&amp;c=apps</a></li>
+    <li>Apple App Store &mdash; <a href="https://apps.apple.com/us/search?term=naam+japa+counter" target="_blank" rel="nofollow noopener">https://apps.apple.com/us/search?term=naam+japa+counter</a></li>
+  </ul>
+
+  <p><strong>&ldquo;mantra counter&rdquo;</strong></p>
+  <ul style="word-break:break-word; overflow-wrap:anywhere;">
+    <li>Google Search &mdash; <a href="https://www.google.com/search?q=mantra+counter" target="_blank" rel="nofollow noopener">https://www.google.com/search?q=mantra+counter</a></li>
+    <li>Google Play &mdash; <a href="https://play.google.com/store/search?q=mantra+counter&amp;c=apps" target="_blank" rel="nofollow noopener">https://play.google.com/store/search?q=mantra+counter&amp;c=apps</a></li>
+    <li>Apple App Store &mdash; <a href="https://apps.apple.com/us/search?term=mantra+counter" target="_blank" rel="nofollow noopener">https://apps.apple.com/us/search?term=mantra+counter</a></li>
+  </ul>
+
+  <p style="font-size:13px; color:var(--subtle);">
+    Tip: our own <a href="{{ '/apps/mantracounter/' | relative_url }}">MantraCounter</a> appears in those store results if you would rather go straight to it.
+  </p>
+
+  <h2>What is a japa counter?</h2>
+  <p>
+    <em>Japa</em> means the repeated chanting of a mantra or a divine name. A japa counter, therefore, is
+    simply the tool that keeps the tally while you chant. That way, your mind can stay on the mantra rather
+    than on the numbers. For example, the oldest japa counter is the mala — a string of 108 beads. Today a mantra
+    counter might also be a small mechanical clicker, a web page, or an app on your phone. Yet every one of
+    them does the same job. It holds your japa count so you do not have to.
+  </p>
+
+  <figure>
+    <img src="{{ '/assets/japa-counter-mala.jpg' | relative_url }}"
+         alt="A traditional japa mala used as a japa counter for counting 108 mantra repetitions"
+         loading="lazy" style="width:100%; border-radius:14px;">
+    <figcaption style="font-size:13px; color:var(--subtle); text-align:center; margin-top:8px;">
+      The japa mala is the original japa counter — one bead for each repetition of the mantra.
+    </figcaption>
+  </figure>
+
+  <h2>Why count your japa? The meaning of 108</h2>
+  <p>
+    Counting is not about turning devotion into a score. Instead, a steady japa count gives your practice
+    structure and a sense of completion. When you set out to chant a fixed number and finish it, the mind
+    settles more readily the next day. So the habit of keeping a clear japa count is, in itself, part of
+    the discipline. A dependable mantra counter makes that habit easy to keep.
+  </p>
+  <p>
+    Most traditions count mantra in rounds of 108. Indeed, a single round of 108 repetitions is considered
+    spiritually complete, which is why a classic mala holds exactly 108 beads plus one "guru" bead. Many
+    practitioners aim for one round a day; others, especially in the Vaishnava tradition, chant sixteen
+    rounds. For that reason, a 108 mantra counter is far more useful than a plain tally. Moreover, the best
+    ones reset neatly at the end of each round and record how many rounds you have done. If you simply want to count
+    mantra up to 108 and start again, any 108 chant counter will do the job.
+  </p>
+
+  <h2>Naam japa and the naam japa counter</h2>
+  <p>
+    <em>Naam japa</em> means the repetition of a divine name — Ram, Krishna, Radha, Shiva, or any name
+    dear to you. A naam japa counter is therefore just a japa counter used for chanting a name rather than
+    a longer Sanskrit mantra. The counting works in the same way. Only the words change. Many devotees keep
+    a naam japa counter running through the day, adding a few repetitions whenever they have a free moment.
+  </p>
+  <p>
+    The most widely counted name practice is the Hare Krishna maha-mantra. A Hare Krishna japa counter
+    typically tracks sixteen rounds a day, the standard laid down in that tradition, where 108 repetitions
+    make one round. Whether you spell it "jaap" or "japa," the tool is the same. A mantra jaap counter and a
+    mantra japa counter are two names for the one device. What matters is that your chosen naam japa counter
+    lets you set the name, count each repetition, and tally the rounds without breaking your flow.
+  </p>
+  <p>
+    A good naam japa counter is also flexible about the name you chant. The same naam japa counter serves a
+    Ram naam practice, a Radha or Krishna japa, or an Om Namah Shivaya japa equally well. You set the name
+    once, and then the counter does the rest. In this sense a naam japa counter and a general mantra counter are
+    the very same tool, pointed at a divine name instead of a longer mantra.
+  </p>
+
+  <figure style="text-align:center;">
+    <img src="{{ '/assets/naam-japa-counter-app.jpg' | relative_url }}"
+         alt="Using a digital japa counter app on a phone as a naam japa counter to count mantra repetitions"
+         loading="lazy"
+         style="display:block; width:100%; max-width:280px; height:auto; margin:0 auto; border-radius:22px; border:1px solid var(--lavender); box-shadow:0 10px 30px rgba(42,31,74,0.18);">
+    <figcaption style="font-size:13px; color:var(--subtle); text-align:center; margin-top:10px;">
+      A digital japa counter app doubles as a naam japa counter and a round tracker on your phone.
+    </figcaption>
+  </figure>
+
+  <h3>Listen: the right way to chant your mantra</h3>
+  <p>
+    However you count, it helps to hear how the mantra should sound before you begin. In this short talk,
+    Dr. Hansaji Yogendra of The Yoga Institute — the oldest organised yoga centre in the world — explains
+    the right way to chant Om, the root sound of every mantra:
+  </p>
+  <div style="position:relative; width:100%; max-width:720px; margin:0 auto; aspect-ratio:16/9; border-radius:14px; overflow:hidden;">
+    <iframe src="https://www.youtube-nocookie.com/embed/eQTenvydZIo"
+      title="Right ways to chant OM — Dr. Hansaji Yogendra, The Yoga Institute"
+      style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </div>
+  <p style="font-size:14px; color:var(--subtle); text-align:center; margin-top:10px;">
+    Dr. Hansaji Yogendra of The Yoga Institute on the right way to chant Om.
+  </p>
+
+  <h3>Listen: how to use a mala for japa</h3>
+  <p>
+    If beads are new to you, watching a short demonstration is the quickest way to learn the grip and the
+    rhythm. In this guided tutorial, Arhanta Yoga shows how to hold the mala and count a full round:
+  </p>
+  <div style="position:relative; width:100%; max-width:720px; margin:0 auto; aspect-ratio:16/9; border-radius:14px; overflow:hidden;">
+    <iframe src="https://www.youtube-nocookie.com/embed/HvL7PgJ2M2c"
+      title="How to Do Mala Japa — a 30-minute guided mantra chanting tutorial by Arhanta Yoga"
+      style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </div>
+  <p style="font-size:14px; color:var(--subtle); text-align:center; margin-top:10px;">
+    "How to Do Mala Japa" — a guided mala and mantra chanting tutorial by Arhanta Yoga.
+  </p>
+
+  <h2>How to use a mantra counter effectively</h2>
+  <p>
+    Whichever counter you choose, a few habits make the practice deeper. First, set a clear daily goal —
+    even one round of 108 is a fine start — and let your japa counter hold you to it. Second, chant at a
+    pace you can sustain; quality matters more than speed. Third, keep the same counter and the same spot
+    each day, because routine itself steadies the mind.
+  </p>
+  <p>
+    Finally, let the counter fade into the background. The point of any mantra counter is to free your
+    attention for the mantra, not to fix it on a rising number. Once you trust that the count is safe, you
+    can close your eyes, breathe, and let each repetition land. Over weeks, a simple japa count becomes a
+    visible record of a practice quietly taking root, and watching that japa count climb is its own quiet
+    encouragement.
+  </p>
+
+  <h2>Other names for a japa counter</h2>
+  <p>
+    You will find the same tool described in many ways, depending on language and tradition, so a short
+    glossary helps. A mantra jaap counter, a mantra chanting counter, and a counter for japa all mean the
+    same device. In a browser it is called a mantra counter online or an online japa mala counter. On a
+    phone, it is a japa mala counter app, a japa counting app, or a mantra japa counting app. A Krishna
+    devotee may look for a hare krishna japa counter. Someone tracking rounds searches for a 108 chant
+    counter or a 108 mantra counter. Whatever the name, each is simply a mantra japa counter that keeps your
+    count while you chant.
+  </p>
+
+  <div class="cross-card">
+    <div class="cross-card-text">
+      <strong>Track your japa with MantraCounter</strong>
+      <p>MantraCounter is a free digital japa counter and naam japa counter for your phone. Enroll any mantra or name, set daily targets and lifetime goals, and count your rounds of 108. All private, all on your device.</p>
+    </div>
+    <a href="{{ '/apps/mantracounter/' | relative_url }}" class="btn">Get MantraCounter →</a>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <details class="faq-item">
+    <summary>Does this online japa counter save my count?</summary>
+    <p>
+      It remembers today's count in your browser so it survives a refresh, but it resets the next
+      day and isn't saved across devices. For a lasting record of your practice, use the
+      <a href="{{ '/apps/mantracounter/' | relative_url }}">MantraCounter app</a>.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Why does the counter reset at 108?</summary>
+    <p>
+      108 is the traditional length of one round of japa, the same count as the beads on a mala.
+      When you reach 108, this tool marks the round complete and starts the next one.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Can I use this japa counter without looking at the screen?</summary>
+    <p>
+      Yes — press the spacebar instead of tapping. It's the easiest key to find by feel, so you can
+      keep your eyes closed while chanting. You can also enable vibration so each count gives a
+      gentle pulse through your device — no sound or screen needed.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Does the counter have sound and vibration?</summary>
+    <p>
+      Yes — a soft tick for each count and a gentle chime when you complete a round of 108. Tap the
+      speaker icon to mute sound, and the phone icon to toggle vibration. Both are on by default and
+      remembered between visits. On mobile, vibration gives a gentle haptic pulse per count and a
+      distinct pattern on round completion.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Can I add a deity image?</summary>
+    <p>
+      Yes — tap the circular area above the counter to upload any image from your device. Your image
+      is stored privately in this browser only — it never leaves your device. Tap "Change" to swap
+      it, or "Remove" to clear it. Images up to 2MB are supported.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>What is a japa counter?</summary>
+    <p>
+      A japa counter is any tool that keeps track of how many times you repeat a mantra or divine name
+      while chanting. It can be a traditional 108-bead mala, a hand tally clicker, an online counter in
+      your browser, or a japa counter app on your phone. Its job is to hold the count so your attention
+      can rest on the mantra.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Which is the best japa counter app?</summary>
+    <p>
+      The best japa counter app is the one you will open every day. Look for a free app that works offline,
+      needs no sign-up, counts rounds of 108, and keeps your history. DailyBliss MantraCounter, Japa 108,
+      and Naam Jap Counter all do this well; the comparison table above lines them up feature by feature.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Is a digital japa counter as good as a mala?</summary>
+    <p>
+      For accuracy, yes — a digital japa counter never miscounts and, unlike beads, it can also track your
+      rounds and your history. A mala, however, carries tradition and the grounding feel of touch. Many
+      practitioners use both: a mala for formal practice, and a japa counter app for counting rounds and
+      chanting on the move.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>What is the difference between a naam japa counter and a mantra counter?</summary>
+    <p>
+      None, mechanically. A naam japa counter is simply a japa counter used to chant a divine name such as
+      Ram or Krishna. A mantra counter is the same tool used for a longer mantra. The counting is
+      identical; only the words you repeat are different.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>Can I count japa on my phone for free?</summary>
+    <p>
+      Yes. A free japa counter app or an online japa mala counter lets you count mantra on your phone with
+      no cost. A good app also sets daily targets, counts your rounds of 108, and keeps your history — all
+      stored privately on your device.
+    </p>
+  </details>
+
+  <details class="faq-item">
+    <summary>What is a japa counter machine?</summary>
+    <p>
+      A japa counter machine is a small hand tally clicker with a button and a number display. You press
+      it once per repetition. This counting machine for japa is inexpensive and pocket-sized. Mechanical
+      versions use number wheels, while a digital japa counting machine shows a readout with a reset button.
+    </p>
+  </details>
+
+  <div style="margin-top:32px;">
+  <h2>Related</h2>
+  <ul>
+    <li><a href="{{ '/blog/best-mantra-counter-apps/' | relative_url }}">10 best mantra counter apps compared</a></li>
+    <li><a href="{{ '/blog/how-to-count-mantras/' | relative_url }}">How to count mantras: japa, malas &amp; the meaning of 108</a></li>
+    <li><a href="{{ '/blog/mantra-counter-online/' | relative_url }}">Mantra counter: the best ways to count 108 chants</a></li>
+    <li><a href="{{ '/blog/japa-naam-japa-mantra-difference/' | relative_url }}">Japa, naam japa &amp; mantra: what's the difference?</a></li>
+    <li><a href="{{ '/blog/hare-krishna-maha-mantra/' | relative_url }}">Hare Krishna maha-mantra: meaning &amp; how to chant</a></li>
+    <li><a href="{{ '/blog/mantra/' | relative_url }}">All mantra guides →</a></li>
+  </ul>
+  </div>
+
+  <div style="margin-top:32px;">
+  <h2>Sources &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://en.wikipedia.org/wiki/Japa" target="_blank" rel="noopener">Japa — Wikipedia</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Japamala" target="_blank" rel="noopener">Japamala (prayer beads) — Wikipedia</a></li>
+    <li><a href="https://yogainternational.com/article/view/string-of-pearls-how-to-use-a-mala" target="_blank" rel="noopener">String of Pearls: How to Use a Mala — Yoga International</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Hare_Krishna_(mantra)" target="_blank" rel="noopener">Hare Krishna (maha-mantra) — Wikipedia</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Tally_counter" target="_blank" rel="noopener">Tally counter (the hand clicker) — Wikipedia</a></li>
+  </ul>
+  </div>
+</article>
+
+<style>
+  .mc-tool {
+    position: relative;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid var(--lavender);
+    border-radius: 20px;
+    padding: 40px 32px;
+    margin: 32px 0;
+    text-align: center;
+  }
+  .mc-deity-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0 8px;
+  }
+  .mc-deity-img-wrap {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px dashed rgba(176, 120, 32, 0.35);
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.5);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    position: relative;
+  }
+  .mc-deity-img-wrap:hover {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(176,120,32,0.12);
+  }
+  .mc-deity-img-wrap.has-image {
+    border-style: solid;
+    border-color: var(--gold);
+  }
+  #mc-deity-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .mc-deity-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .mc-deity-add-hint {
+    font-size: 10px;
+    color: var(--subtle);
+    letter-spacing: 0.03em;
+    font-family: var(--font-ui, Jost, sans-serif);
+  }
+  .mc-deity-controls {
+    display: flex;
+    gap: 8px;
+  }
+  .mc-deity-change, .mc-deity-remove {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    border: 1px solid rgba(160,130,200,0.3);
+    background: rgba(255,255,255,0.6);
+    color: var(--subtle);
+    cursor: pointer;
+    font-family: var(--font-ui, Jost, sans-serif);
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .mc-deity-change:hover { border-color: var(--gold); color: var(--gold-dim); }
+  .mc-deity-remove:hover { border-color: #c0392b; color: #c0392b; }
+  .mc-vibrate-toggle {
+    position: absolute;
+    top: 54px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(160, 130, 200, 0.3);
+    background: rgba(255, 255, 255, 0.6);
+    color: var(--gold-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .mc-vibrate-toggle:hover { background: rgba(176, 120, 32, 0.12); }
+  .mc-vibrate-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .mc-vibrate-toggle.is-muted { color: var(--subtle); opacity: 0.7; }
+  .mc-sound-toggle {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(160, 130, 200, 0.3);
+    background: rgba(255, 255, 255, 0.6);
+    color: var(--gold-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .mc-sound-toggle:hover { background: rgba(176, 120, 32, 0.12); }
+  .mc-sound-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .mc-sound-toggle.is-muted { color: var(--subtle); opacity: 0.7; }
+  .mc-ring-wrap {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mc-ring-wrap:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 6px;
+    border-radius: 50%;
+  }
+  .mc-ring { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .mc-ring-bg {
+    fill: none;
+    stroke: rgba(160, 130, 200, 0.18);
+    stroke-width: 10;
+  }
+  .mc-ring-progress {
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 10;
+    stroke-linecap: round;
+    stroke-dasharray: 596.9;
+    stroke-dashoffset: 596.9;
+    transition: stroke-dashoffset 0.25s ease;
+  }
+  .mc-ring-center {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+  .mc-count {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .mc-of108 {
+    font-size: 11px;
+    color: var(--subtle);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+  .mc-tap-hint {
+    font-size: 12px;
+    color: var(--subtle);
+    margin-top: 22px;
+    letter-spacing: 0.5px;
+  }
+  .mc-tap-hint kbd {
+    background: rgba(176, 120, 32, 0.12);
+    border: 1px solid rgba(176, 120, 32, 0.35);
+    border-radius: 5px;
+    padding: 1px 7px;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    color: var(--gold-dim);
+  }
+  .mc-rounds {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 8px;
+  }
+  .mc-reset { margin-top: 20px; }
+  .mc-flash {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(28, 22, 38, 0.92);
+    border-radius: 50%;
+    color: var(--gold-glow);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+  }
+  .mc-flash.is-visible { opacity: 1; }
+  @media (max-width: 480px) {
+    .mc-ring-wrap { width: 180px; height: 180px; }
+    .mc-count { font-size: 52px; }
+  }
+</style>
+
+<script>
+(function () {
+  var CIRCUMFERENCE = 596.9; // 2 * PI * r(95)
+  var ring = document.getElementById('mc-ring-progress');
+  var countEl = document.getElementById('mc-count');
+  var roundsEl = document.getElementById('mc-rounds');
+  var tapEl = document.getElementById('mc-tap');
+  var resetBtn = document.getElementById('mc-reset');
+  var flashEl = document.getElementById('mc-flash');
+  var soundBtn = document.getElementById('mc-sound-toggle');
+  var iconOn = soundBtn.querySelector('.mc-icon-on');
+  var iconOff = soundBtn.querySelector('.mc-icon-off');
+  var vibrateBtn = document.getElementById('mc-vibrate-toggle');
+  var vibIconOn = vibrateBtn.querySelector('.mc-vib-on');
+  var vibIconOff = vibrateBtn.querySelector('.mc-vib-off');
+
+  // --- Vibration ---
+  var VIBRATE_KEY = 'dailybliss_mantra_counter_vibrate';
+  var vibrateOn = true;
+  try {
+    var savedVibrate = localStorage.getItem(VIBRATE_KEY);
+    if (savedVibrate !== null) vibrateOn = savedVibrate === 'on';
+  } catch(e) {}
+
+  function updateVibrateIcon() {
+    vibIconOn.style.display = vibrateOn ? '' : 'none';
+    vibIconOff.style.display = vibrateOn ? 'none' : '';
+    vibrateBtn.classList.toggle('is-muted', !vibrateOn);
+    vibrateBtn.setAttribute('aria-pressed', String(vibrateOn));
+    vibrateBtn.setAttribute('aria-label', vibrateOn ? 'Mute vibration' : 'Unmute vibration');
+  }
+
+  function vibrate(pattern) {
+    if (!vibrateOn) return;
+    if (navigator.vibrate) { navigator.vibrate(pattern); }
+  }
+
+  vibrateBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    vibrateOn = !vibrateOn;
+    try { localStorage.setItem(VIBRATE_KEY, vibrateOn ? 'on' : 'off'); } catch(e2) {}
+    updateVibrateIcon();
+    vibrateBtn.blur();
+  });
+  updateVibrateIcon();
+
+  // --- Deity image upload ---
+  var DEITY_IMG_KEY = 'dailybliss_mantra_counter_deity_img';
+  var deityImgWrap = document.getElementById('mc-deity-img-wrap');
+  var deityImg = document.getElementById('mc-deity-img');
+  var deityPlaceholder = document.getElementById('mc-deity-placeholder');
+  var deityControls = document.getElementById('mc-deity-controls');
+  var deityInput = document.getElementById('mc-deity-input');
+  var deityChangeBtn = document.getElementById('mc-deity-change');
+  var deityRemoveBtn = document.getElementById('mc-deity-remove');
+
+  function loadDeityImage(dataUrl) {
+    if (!dataUrl) return;
+    deityImg.src = dataUrl;
+    deityImg.style.display = 'block';
+    deityPlaceholder.style.display = 'none';
+    deityImgWrap.classList.add('has-image');
+    deityControls.style.display = 'flex';
+  }
+
+  function clearDeityImage() {
+    deityImg.src = '';
+    deityImg.style.display = 'none';
+    deityPlaceholder.style.display = 'flex';
+    deityImgWrap.classList.remove('has-image');
+    deityControls.style.display = 'none';
+    try { localStorage.removeItem(DEITY_IMG_KEY); } catch(e) {}
+  }
+
+  // Load saved image on page load
+  try {
+    var savedDeityImg = localStorage.getItem(DEITY_IMG_KEY);
+    if (savedDeityImg) loadDeityImage(savedDeityImg);
+  } catch(e) {}
+
+  // Tap the image area (or placeholder) to open file picker
+  deityImgWrap.addEventListener('click', function() {
+    // Only open picker if no image yet (if image exists, controls handle it)
+    if (!deityImg.src || deityImg.style.display === 'none') {
+      deityInput.click();
+    }
+  });
+
+  deityChangeBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    deityInput.click();
+    deityChangeBtn.blur();
+  });
+
+  deityRemoveBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    clearDeityImage();
+    deityRemoveBtn.blur();
+  });
+
+  deityInput.addEventListener('change', function() {
+    var file = deityInput.files && deityInput.files[0];
+    if (!file) return;
+    // Validate it's an image and not too large (max 2MB)
+    if (!file.type.startsWith('image/')) return;
+    if (file.size > 2 * 1024 * 1024) {
+      alert('Image is too large — please choose one under 2MB.');
+      return;
+    }
+    var reader = new FileReader();
+    reader.onload = function(e) {
+      var dataUrl = e.target.result;
+      loadDeityImage(dataUrl);
+      try { localStorage.setItem(DEITY_IMG_KEY, dataUrl); } catch(err) {
+        // localStorage quota exceeded — show image this session but can't save
+        console.warn('Could not save deity image to localStorage:', err);
+      }
+    };
+    reader.readAsDataURL(file);
+    // Reset input so same file can be re-selected if removed and re-added
+    deityInput.value = '';
+  });
+
+  // --- Sound (synthesized, no audio files needed) ---
+  var SOUND_KEY = 'dailybliss_mantra_counter_sound';
+  var soundOn = true;
+  try {
+    var savedSound = localStorage.getItem(SOUND_KEY);
+    if (savedSound !== null) soundOn = savedSound === 'on';
+  } catch (e) {}
+
+  var audioCtx = null;
+  function getAudioCtx() {
+    if (!audioCtx) {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      audioCtx = new AC();
+    }
+    if (audioCtx.state === 'suspended') { audioCtx.resume(); }
+    return audioCtx;
+  }
+
+  function tone(freq, startTime, duration, peakGain) {
+    var ctx = getAudioCtx();
+    if (!ctx) return;
+    var osc = ctx.createOscillator();
+    var gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.0001, startTime);
+    gain.gain.exponentialRampToValueAtTime(peakGain, startTime + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(startTime);
+    osc.stop(startTime + duration + 0.02);
+  }
+
+  // Richer, bell-like tone: a fundamental plus a quieter overtone, for the
+  // round-complete chime — gives it body/ring rather than a plain blip.
+  function bellTone(freq, startTime, duration, peakGain) {
+    var ctx = getAudioCtx();
+    if (!ctx) return;
+    var osc = ctx.createOscillator();
+    var gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.0001, startTime);
+    gain.gain.exponentialRampToValueAtTime(peakGain, startTime + 0.008);
+    gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(startTime);
+    osc.stop(startTime + duration + 0.02);
+
+    var overtone = ctx.createOscillator();
+    var overtoneGain = ctx.createGain();
+    overtone.type = 'sine';
+    overtone.frequency.value = freq * 2;
+    overtoneGain.gain.setValueAtTime(0.0001, startTime);
+    overtoneGain.gain.exponentialRampToValueAtTime(peakGain * 0.35, startTime + 0.008);
+    overtoneGain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration * 0.6);
+    overtone.connect(overtoneGain);
+    overtoneGain.connect(ctx.destination);
+    overtone.start(startTime);
+    overtone.stop(startTime + duration * 0.6 + 0.02);
+  }
+
+  function playTick() {
+    if (!soundOn) return;
+    var ctx = getAudioCtx();
+    if (!ctx) return;
+    tone(880, ctx.currentTime, 0.09, 0.16);
+  }
+
+  function playChime() {
+    if (!soundOn) return;
+    var ctx = getAudioCtx();
+    if (!ctx) return;
+    var now = ctx.currentTime;
+    bellTone(440, now, 0.9, 0.34);
+    bellTone(660, now + 0.11, 1.0, 0.36);
+    bellTone(880, now + 0.22, 1.2, 0.32);
+  }
+
+  function updateSoundIcon() {
+    iconOn.style.display = soundOn ? '' : 'none';
+    iconOff.style.display = soundOn ? 'none' : '';
+    soundBtn.classList.toggle('is-muted', !soundOn);
+    soundBtn.setAttribute('aria-pressed', String(soundOn));
+    soundBtn.setAttribute('aria-label', soundOn ? 'Mute sound' : 'Unmute sound');
+  }
+
+  soundBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    soundOn = !soundOn;
+    try { localStorage.setItem(SOUND_KEY, soundOn ? 'on' : 'off'); } catch (e2) {}
+    updateSoundIcon();
+    if (soundOn) { getAudioCtx(); playTick(); } // quick confirmation tick when turning on
+    soundBtn.blur(); // release focus so the spacebar resumes counting instead of re-toggling sound
+  });
+
+  updateSoundIcon();
+
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+
+  var STORAGE_KEY = 'dailybliss_mantra_counter';
+  var state = { date: todayKey(), count: 0, rounds: 0 };
+
+  try {
+    var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (saved && saved.date === todayKey()) {
+      state = saved;
+    }
+  } catch (e) { /* localStorage unavailable — just use defaults */ }
+
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  function render() {
+    countEl.textContent = state.count;
+    roundsEl.textContent = state.rounds + (state.rounds === 1 ? ' round completed today' : ' rounds completed today');
+    var fraction = Math.min(state.count / 108, 1);
+    ring.style.strokeDashoffset = String(CIRCUMFERENCE * (1 - fraction));
+  }
+
+  function showFlash() {
+    flashEl.classList.add('is-visible');
+    setTimeout(function () { flashEl.classList.remove('is-visible'); }, 1100);
+  }
+
+  function increment() {
+    state.count += 1;
+    if (state.count >= 108) {
+      state.rounds += 1;
+      render();
+      playChime();
+      vibrate([80, 40, 80, 40, 200]); // distinctive pattern for round complete
+      showFlash();
+      setTimeout(function () {
+        state.count = 0;
+        render();
+        save();
+      }, 700);
+      save();
+      return;
+    }
+    playTick();
+    vibrate(30); // short pulse per count
+    render();
+    save();
+  }
+
+  function resetToday() {
+    state = { date: todayKey(), count: 0, rounds: 0 };
+    render();
+    save();
+  }
+
+  tapEl.addEventListener('click', increment);
+  tapEl.addEventListener('keydown', function (e) {
+    if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); increment(); }
+  });
+
+  window.addEventListener('keydown', function (e) {
+    if (e.code === 'Space' && e.target.tagName !== 'BUTTON' && e.target !== tapEl) {
+      e.preventDefault();
+      increment();
+    }
+  });
+
+  resetBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    resetToday();
+    resetBtn.blur(); // release focus so the spacebar resumes counting instead of re-triggering reset
+  });
+
+  render();
+})();
+</script>
