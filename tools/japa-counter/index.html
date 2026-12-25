@@ -49,7 +49,7 @@ redirect_from:
   </div>
 
   <div class="mc-tool" id="tool">
-    <button class="mc-sound-toggle" id="mc-sound-toggle" type="button" aria-label="Toggle sound" aria-pressed="true">
+    <button class="mc-sound-toggle" id="mc-sound-toggle" type="button" aria-label="Toggle sound" title="Mute sound" aria-pressed="true">
       <svg class="mc-icon-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 9v6h4l5 5V4L8 9H4z"></path>
         <path d="M16.5 8.5a5 5 0 0 1 0 7"></path>
@@ -60,8 +60,9 @@ redirect_from:
         <line x1="17" y1="9" x2="22" y2="14"></line>
         <line x1="22" y1="9" x2="17" y2="14"></line>
       </svg>
+      <span class="mc-toggle-label">Sound</span>
     </button>
-    <button class="mc-vibrate-toggle" id="mc-vibrate-toggle" type="button" aria-label="Toggle vibration" aria-pressed="true">
+    <button class="mc-vibrate-toggle" id="mc-vibrate-toggle" type="button" aria-label="Toggle vibration" title="Turn off vibration" aria-pressed="true">
       <svg class="mc-vib-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M8 5H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"></path>
         <path d="M16 5h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
@@ -73,8 +74,9 @@ redirect_from:
         <rect x="8" y="3" width="8" height="18" rx="1"></rect>
         <line x1="2" y1="2" x2="22" y2="22" stroke="currentColor" stroke-width="1.8"></line>
       </svg>
+      <span class="mc-toggle-label">Vibrate</span>
     </button>
-    <div class="mc-ring-wrap" id="mc-tap" role="button" aria-label="Tap to count a mantra" tabindex="0">
+    <div class="mc-ring-wrap" id="mc-tap" role="button" aria-label="Tap to count a mantra" title="Tap to count — or press the spacebar" tabindex="0">
       <svg class="mc-ring" viewBox="0 0 220 220">
         <circle class="mc-ring-bg" cx="110" cy="110" r="95"></circle>
         <circle class="mc-ring-progress" id="mc-ring-progress" cx="110" cy="110" r="95"></circle>
@@ -87,7 +89,7 @@ redirect_from:
     </div>
     <p class="mc-tap-hint">Tap the circle, or press <kbd>Space</kbd></p>
     <p class="mc-rounds" id="mc-rounds">0 rounds completed today</p>
-    <button class="btn btn-ghost mc-reset" id="mc-reset" type="button">Reset today's count</button>
+    <button class="btn btn-ghost mc-reset" id="mc-reset" type="button" title="Reset today's count and rounds to zero">Reset today's count</button>
   </div>
 
   <h2>How to use this japa counter</h2>
@@ -747,17 +749,17 @@ redirect_from:
   .mc-deity-remove:hover { border-color: #c0392b; color: #c0392b; }
   .mc-vibrate-toggle {
     position: absolute;
-    top: 54px;
-    right: 16px;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
+    top: 50px;
+    right: 14px;
+    height: 29px;
+    padding: 0 11px 0 8px;
+    border-radius: 15px;
     border: 1px solid rgba(160, 130, 200, 0.3);
-    background: rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.78);
     color: var(--gold-dim);
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 5px;
     cursor: pointer;
     transition: background 0.2s ease, color 0.2s ease;
   }
@@ -766,19 +768,25 @@ redirect_from:
   .mc-vibrate-toggle.is-muted { color: var(--subtle); opacity: 0.7; }
   .mc-sound-toggle {
     position: absolute;
-    top: 16px;
-    right: 16px;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
+    top: 14px;
+    right: 14px;
+    height: 29px;
+    padding: 0 11px 0 8px;
+    border-radius: 15px;
     border: 1px solid rgba(160, 130, 200, 0.3);
-    background: rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.78);
     color: var(--gold-dim);
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 5px;
     cursor: pointer;
     transition: background 0.2s ease, color 0.2s ease;
+  }
+  .mc-toggle-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    line-height: 1;
   }
   .mc-sound-toggle:hover { background: rgba(176, 120, 32, 0.12); }
   .mc-sound-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
@@ -909,6 +917,7 @@ redirect_from:
     vibrateBtn.classList.toggle('is-muted', !vibrateOn);
     vibrateBtn.setAttribute('aria-pressed', String(vibrateOn));
     vibrateBtn.setAttribute('aria-label', vibrateOn ? 'Mute vibration' : 'Unmute vibration');
+    vibrateBtn.setAttribute('title', vibrateOn ? 'Turn off vibration' : 'Turn on vibration');
   }
 
   function vibrate(pattern) {
@@ -1090,6 +1099,7 @@ redirect_from:
     soundBtn.classList.toggle('is-muted', !soundOn);
     soundBtn.setAttribute('aria-pressed', String(soundOn));
     soundBtn.setAttribute('aria-label', soundOn ? 'Mute sound' : 'Unmute sound');
+    soundBtn.setAttribute('title', soundOn ? 'Mute sound' : 'Turn on sound');
   }
 
   soundBtn.addEventListener('click', function (e) {
