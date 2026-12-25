@@ -14,7 +14,7 @@ DailyBliss publishes free browser tools, mobile apps, and in-depth guides. The t
 
 - [Brahma Muhurta Calculator](https://dailybliss.app/tools/brahma-muhurta/): Find tomorrow's Brahma Muhurta window — search by city, use your GPS location, or enter coordinates.
 - [Brahma Muhurta Calendar](https://dailybliss.app/tools/brahma-muhurta-calendar/): Annual Brahma Muhurta times for any city in the world; supports `?city=<slug>` to open a specific city directly.
-- [Online Mantra Counter](https://dailybliss.app/tools/mantra-counter/): A free online japa counter — tap or press the spacebar to count, tracks rounds of 108.
+- [Japa Counter](https://dailybliss.app/tools/japa-counter/): A free online japa counter and mantra counter — tap or press the spacebar to count your mantra or naam japa, tracks rounds of 108, with sound and vibration. Includes a full guide comparing malas, clickers, online counters and apps.
 - [Mantra Library](https://dailybliss.app/tools/mantra-library/): A searchable library of classical mantras with Devanagari script, transliteration, pronunciation, and meaning.
 
 ## Brahma Muhurta guides
@@ -31,7 +31,6 @@ DailyBliss publishes free browser tools, mobile apps, and in-depth guides. The t
 
 ## Japa & mantra-counting guides
 
-- [Japa Counter: Best Apps, Online Tools & Malas Compared](https://dailybliss.app/blog/japa-counter/): A comparison of japa counter options — naam japa counter and mantra counter apps, online counters, and malas — with how to choose.
 - [How to Count Mantras: Japa, Malas & the Meaning of 108](https://dailybliss.app/blog/how-to-count-mantras/): What japa is, how to use a mala, and why mantras are counted in 108.
 - [Ways to Count Mantra Chants](https://dailybliss.app/blog/mantra-counter-online/): Compare mala, finger counting, online counter, and app.
 - [10 Best Mantra Counter Apps](https://dailybliss.app/blog/best-mantra-counter-apps/): A comparison of mantra counter apps for japa with ratings and links.

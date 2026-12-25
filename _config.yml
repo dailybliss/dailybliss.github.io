@@ -16,6 +16,7 @@ exclude:
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # Give the programmatic city pages a last-modified date + daily change frequency
 # so jekyll-sitemap emits <lastmod> and <changefreq> for them.
